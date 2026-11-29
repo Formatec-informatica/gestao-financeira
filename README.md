@@ -15,9 +15,10 @@ A versão mais recente fica na pasta [`versao`](versao). **Baixe o arquivo do se
 | Arquivo | Sistema |
 |---|---|
 | [Instalador_GestaoFinanceira_1.0.7.exe](https://raw.githubusercontent.com/Formatec-informatica/gestao-financeira/main/versao/Instalador_GestaoFinanceira_1.0.7.exe) | 🪟 **Windows** 10 ou 11, 64 bits: instala ou atualiza o programa |
-| [Instalador_GestaoFinanceira_Mac_1.0.7_x86_64.pkg](https://raw.githubusercontent.com/Formatec-informatica/gestao-financeira/main/versao/Instalador_GestaoFinanceira_Mac_1.0.7_x86_64.pkg) | 🍎 **Mac** (processador Intel ou chip Apple M1, M2, M3...) |
+| [Instalador_GestaoFinanceira_Mac_1.0.7_arm64.pkg](https://raw.githubusercontent.com/Formatec-informatica/gestao-financeira/main/versao/Instalador_GestaoFinanceira_Mac_1.0.7_arm64.pkg) | 🍎 **Mac com chip Apple** (M1, M2, M3, M4...) |
+| [Instalador_GestaoFinanceira_Mac_1.0.7_x86_64.pkg](https://raw.githubusercontent.com/Formatec-informatica/gestao-financeira/main/versao/Instalador_GestaoFinanceira_Mac_1.0.7_x86_64.pkg) | 🍎 **Mac com processador Intel** |
 
-> 🍎 **Mac com chip Apple (M1, M2, M3...):** use o mesmo instalador. Ao instalar (ou na primeira vez que abrir o programa), o Mac pergunta se quer instalar o **Rosetta** (tradutor da própria Apple para programas feitos para Intel): clique em **Instalar** e pronto, das próximas vezes ele abre direto.
+> 🍎 **Qual é o meu Mac?** Menu  › **Sobre este Mac**: aparece "Chip Apple M..." (baixe o `arm64`) ou "Processador Intel" (baixe o `x86_64`).
 
 O SHA-256 de cada arquivo está em [`versao/SHA256SUMS.txt`](versao/SHA256SUMS.txt).
 

@@ -12,8 +12,8 @@
       "sha256": "a73d946fa336710e34b3570e975b3794e711313dd7f618f3b8bd56ec54f6f393"
     },
     "arm64": {
-      "url": "https://raw.githubusercontent.com/Formatec-informatica/gestao-financeira/main/versao/Instalador_GestaoFinanceira_Mac_1.0.7_x86_64.pkg",
-      "sha256": "a73d946fa336710e34b3570e975b3794e711313dd7f618f3b8bd56ec54f6f393"
+      "url": "https://raw.githubusercontent.com/Formatec-informatica/gestao-financeira/main/versao/Instalador_GestaoFinanceira_Mac_1.0.7_arm64.pkg",
+      "sha256": "b0f9aa971612663c408eab2829d11a917bdf262f01ae434292e6a4b15b02b7a5"
     }
   }
 }
