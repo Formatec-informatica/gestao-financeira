@@ -1,13 +1,15 @@
 {
-  "versao": "1.0.6",
-  "data": "21/11/2026",
-  "notas": "Gestão Financeira 1.0.6\n- Estoque: nova coluna ID com o número de cada produto ou serviço (o mesmo da Precificação)\n- A pesquisa do Estoque também encontra pelo ID",
+  "versao": "1.0.7",
+  "data": "29/11/2026",
+  "notas": "Gestão Financeira 1.0.7\n- Estoque: preço de venda sem Markup (valor pago + lucro em % ou R$), colunas Preço de venda e Valor total\n- Precificação: Calcular por folhas só nos produtos impressos em folhas\n- Guia de uso: vídeos tutoriais do YouTube\n- Pedido Em aberto nas Entradas e aviso no fechamento de caixa\n- Contas: remarcar a data, baixa no dia do pagamento e coluna Lançamento\n- Até 2 empresas ou pessoas físicas; Excluídos também em Precificação, Estoque, Cadastro e Contas\n- Versão para Mac, com aviso de versão nova\n- Correções e ajustes de tela",
   "instalador": {
-    "url": "https://raw.githubusercontent.com/Formatec-informatica/gestao-financeira/main/versao/Instalador_GestaoFinanceira.exe",
-    "sha256": "26b3c56676079946e9fd5306fa83ff01ce121bcbc5df9b745f87efead5568250"
+    "url": "https://raw.githubusercontent.com/Formatec-informatica/gestao-financeira/main/versao/Instalador_GestaoFinanceira_1.0.7.exe",
+    "sha256": "aa4dfe2071c9ac17b2f1afaa3f1c37d371e9d581d28b26467cc55c970e0330fa"
   },
-  "portatil": {
-    "url": "https://raw.githubusercontent.com/Formatec-informatica/gestao-financeira/main/versao/GestaoFinanceira_Portatil.exe",
-    "sha256": "51a8b4082dae6fcbfaa4db98904b26dcb41e047d2219ed4a6ca0765366b15470"
+  "mac": {
+    "x86_64": {
+      "url": "https://raw.githubusercontent.com/Formatec-informatica/gestao-financeira/main/versao/Instalador_GestaoFinanceira_Mac_1.0.7_x86_64.pkg",
+      "sha256": "a73d946fa336710e34b3570e975b3794e711313dd7f618f3b8bd56ec54f6f393"
+    }
   }
 }

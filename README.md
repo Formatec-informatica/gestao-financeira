@@ -2,29 +2,33 @@
 
 **Formatec Solução em Informática**
 
-Aplicativo para Windows que controla as **entradas** (vendas) e as **saídas** (gastos) do mês, com resumo, filtros,
+Aplicativo para **Windows** e **Mac** que controla as **entradas** (vendas) e as **saídas** (gastos) do mês, com resumo, filtros,
 busca, recibos, relatórios em PDF e planilhas do Excel geradas automaticamente. Tem dois modos, com dados
 separados: **🏢 Empresa** e **🏠 Familiar** (as finanças da casa).
 
-**Versão atual: 1.0.6** (21/11/2026): Estoque com a coluna ID de cada produto ou serviço, e pesquisa pelo ID
+**Versão atual: 1.0.7** (29/11/2026): Estoque com preço de venda sem Markup, vídeos tutoriais no Guia de uso, pedido Em aberto, até 2 cadastros, aba Excluídos em mais telas e versão para Mac
 
 ## Download
 
-A versão mais recente fica na pasta [`versao`](versao):
+A versão mais recente fica na pasta [`versao`](versao). **Baixe o arquivo do seu sistema:**
 
-| Arquivo | Para quê |
+| Arquivo | Sistema |
 |---|---|
-| [Instalador_GestaoFinanceira.exe](https://raw.githubusercontent.com/Formatec-informatica/gestao-financeira/main/versao/Instalador_GestaoFinanceira.exe) | Instala ou atualiza o programa (recomendado) |
-| [GestaoFinanceira_Portatil.exe](https://raw.githubusercontent.com/Formatec-informatica/gestao-financeira/main/versao/GestaoFinanceira_Portatil.exe) | Versão portátil: um arquivo só, sem instalar. Os dados ficam na mesma pasta do programa |
+| [Instalador_GestaoFinanceira_1.0.7.exe](https://raw.githubusercontent.com/Formatec-informatica/gestao-financeira/main/versao/Instalador_GestaoFinanceira_1.0.7.exe) | 🪟 **Windows** 10 ou 11, 64 bits: instala ou atualiza o programa |
+| [Instalador_GestaoFinanceira_Mac_1.0.7_x86_64.pkg](https://raw.githubusercontent.com/Formatec-informatica/gestao-financeira/main/versao/Instalador_GestaoFinanceira_Mac_1.0.7_x86_64.pkg) | 🍎 **Mac com processador Intel** |
+
+> 🍎 **Mac com chip Apple (M1, M2, M3...):** o instalador próprio chega em breve. Para saber o seu: menu  › **Sobre este Mac** (aparece "Chip Apple" ou "Processador Intel").
 
 O SHA-256 de cada arquivo está em [`versao/SHA256SUMS.txt`](versao/SHA256SUMS.txt).
 
-**Atualização automática:** a partir da 1.0.0, o programa procura versão nova ao abrir, baixa, confere e instala sozinho quando estiver livre, sem mexer nos seus dados. Quem tem a 1.3.14 ou anterior precisa instalar a 1.0.0 uma vez, por cima (os dados ficam). Para desligar ou procurar na hora: botão **🔖 Versão** (ou **Ferramentas > 🔄 Sobre e atualizações**).
-
-**Requisitos:** Windows 10 ou 11, 64 bits.
+**🪟 Windows: atualização automática.** O programa procura versão nova ao abrir, baixa, confere e instala sozinho quando estiver livre, sem mexer nos seus dados. Para desligar ou procurar na hora: botão **🔖 Versão** (ou **Ferramentas > 🔄 Sobre e atualizações**).
 
 > Na primeira vez, o Windows pode mostrar o aviso do SmartScreen ("O Windows protegeu o computador"). Clique em
 > **Mais informações** e depois em **Executar assim mesmo**.
+
+**🍎 Mac: instalação e aviso de versão nova.** Dois cliques no `.pkg` › **Continuar** › **Instalar** (o Mac pede a senha do computador); o programa vai para a pasta **Aplicativos**. A partir da 1.0.7, quando sai uma versão nova o programa avisa e baixa o instalador: é só clicar em Continuar e Instalar de novo. Os dados não se perdem.
+
+> Se o Mac bloquear o instalador por não ser da App Store: clique com o **botão direito** no `.pkg` › **Abrir** › **Abrir**.
 
 ## O que ele faz
 
