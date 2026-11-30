@@ -6,7 +6,7 @@ Aplicativo para **Windows** e **Mac** que controla as **entradas** (vendas) e as
 busca, recibos, relatórios em PDF e planilhas do Excel geradas automaticamente. Tem dois modos, com dados
 separados: **🏢 Empresa** e **🏠 Familiar** (as finanças da casa).
 
-**Versão atual: 1.0.7** (29/11/2026): Estoque com preço de venda sem Markup, vídeos tutoriais no Guia de uso, pedido Em aberto, até 2 cadastros, aba Excluídos em mais telas e versão para Mac
+**Versão atual: 1.0.8** (30/11/2026): abre mais rápido no Windows, números no mesmo padrão (30% / 30,20%) e janela de adicionar item sem botões cortados
 
 ## Download
 
@@ -14,9 +14,9 @@ A versão mais recente fica na pasta [`versao`](versao). **Baixe o arquivo do se
 
 | Arquivo | Sistema |
 |---|---|
-| [Instalador_GestaoFinanceira_1.0.7.exe](https://raw.githubusercontent.com/Formatec-informatica/gestao-financeira/main/versao/Instalador_GestaoFinanceira_1.0.7.exe) | 🪟 **Windows** 10 ou 11, 64 bits: instala ou atualiza o programa |
-| [Instalador_GestaoFinanceira_Mac_1.0.7_arm64.pkg](https://raw.githubusercontent.com/Formatec-informatica/gestao-financeira/main/versao/Instalador_GestaoFinanceira_Mac_1.0.7_arm64.pkg) | 🍎 **Mac com chip Apple** (M1, M2, M3, M4...) |
-| [Instalador_GestaoFinanceira_Mac_1.0.7_x86_64.pkg](https://raw.githubusercontent.com/Formatec-informatica/gestao-financeira/main/versao/Instalador_GestaoFinanceira_Mac_1.0.7_x86_64.pkg) | 🍎 **Mac com processador Intel** |
+| [Instalador_GestaoFinanceira_1.0.8.exe](https://raw.githubusercontent.com/Formatec-informatica/gestao-financeira/main/versao/Instalador_GestaoFinanceira_1.0.8.exe) | 🪟 **Windows** 10 ou 11, 64 bits: instala ou atualiza o programa |
+| [Instalador_GestaoFinanceira_Mac_1.0.8_arm64.pkg](https://raw.githubusercontent.com/Formatec-informatica/gestao-financeira/main/versao/Instalador_GestaoFinanceira_Mac_1.0.8_arm64.pkg) | 🍎 **Mac com chip Apple** (M1, M2, M3, M4...) |
+| [Instalador_GestaoFinanceira_Mac_1.0.8_x86_64.pkg](https://raw.githubusercontent.com/Formatec-informatica/gestao-financeira/main/versao/Instalador_GestaoFinanceira_Mac_1.0.8_x86_64.pkg) | 🍎 **Mac com processador Intel** |
 
 > 🍎 **Qual é o meu Mac?** Menu  › **Sobre este Mac**: aparece "Chip Apple M..." (baixe o `arm64`) ou "Processador Intel" (baixe o `x86_64`).
 
@@ -27,7 +27,7 @@ O SHA-256 de cada arquivo está em [`versao/SHA256SUMS.txt`](versao/SHA256SUMS.t
 > Na primeira vez, o Windows pode mostrar o aviso do SmartScreen ("O Windows protegeu o computador"). Clique em
 > **Mais informações** e depois em **Executar assim mesmo**.
 
-**🍎 Mac: instalação e aviso de versão nova.** Dois cliques no `.pkg` › **Continuar** › **Instalar** (o Mac pede a senha do computador); o programa vai para a pasta **Aplicativos**. A partir da 1.0.7, quando sai uma versão nova o programa avisa e baixa o instalador: é só clicar em Continuar e Instalar de novo. Os dados não se perdem.
+**🍎 Mac: instalação e aviso de versão nova.** Dois cliques no `.pkg` › **Continuar** › **Instalar** (o Mac pede a senha do computador); o programa vai para a pasta **Aplicativos**. A partir da 1.0.8, quando sai uma versão nova o programa avisa e baixa o instalador: é só clicar em Continuar e Instalar de novo. Os dados não se perdem.
 
 > Se o Mac bloquear o instalador por não ser da App Store: clique com o **botão direito** no `.pkg` › **Abrir** › **Abrir**.
 
