@@ -1,19 +1,19 @@
 {
-  "versao": "1.0.8",
+  "versao": "1.0.9",
   "data": "30/11/2026",
-  "notas": "Gestão Financeira 1.0.8\n- Abre mais rápido no Windows (programa instalado em pasta)\n- Sem janelinhas piscando antes do login\n- Números no mesmo padrão: 30% / 30,20%, valores 30.000,00 e quantidades 1, 10, 1.000\n- Adicionar item: nomes compridos em 2 linhas e botões sem texto cortado\n- Correção no aviso de porta de rede ocupada",
+  "notas": "Gestão Financeira 1.0.9\n- Ordens de serviço: equipamento, defeito, técnico, previsão e etapas até a entrega (vira venda)\n- Orçamentos: número, validade, impressão/PDF e aprovar para virar venda ou OS\n- Estoque reservado pelos pedidos em aberto e pelas OS; aviso dos orçamentos",
   "instalador": {
-    "url": "https://raw.githubusercontent.com/Formatec-informatica/gestao-financeira/main/versao/Instalador_GestaoFinanceira_1.0.8.exe",
-    "sha256": "46146732b374801005bc8cfbb12ffc9f6297808bc68ead85c9e8df8bd1426d8b"
+    "url": "https://raw.githubusercontent.com/Formatec-informatica/gestao-financeira/main/versao/GestaoFinanceira_v1.0.9.exe",
+    "sha256": "46255f61c48840886484b03c29c7f82c0c46ba75c8f68daf24a72d749fa60d5c"
   },
   "mac": {
     "arm64": {
-      "url": "https://raw.githubusercontent.com/Formatec-informatica/gestao-financeira/main/versao/Instalador_GestaoFinanceira_Mac_1.0.8_arm64.pkg",
-      "sha256": "af3200cc70e57be51a6a3efbd35c0436c12daa5ae0ca53742c7fc7f92e2f43e0"
+      "url": "https://raw.githubusercontent.com/Formatec-informatica/gestao-financeira/main/versao/GestaoFinanceira_v1.0.9_Mac_ChipApple.pkg",
+      "sha256": "06479e3fb8fd4e61cf38a49d7ea9e44c37131cd72e5fbefdc8ad94dc3c79bd17"
     },
     "x86_64": {
-      "url": "https://raw.githubusercontent.com/Formatec-informatica/gestao-financeira/main/versao/Instalador_GestaoFinanceira_Mac_1.0.8_x86_64.pkg",
-      "sha256": "4305b66133f591cce5b25c8113e2238c6f59cdd82d5096c47d26f5b8558a3c11"
+      "url": "https://raw.githubusercontent.com/Formatec-informatica/gestao-financeira/main/versao/GestaoFinanceira_v1.0.9_Mac_Intel.pkg",
+      "sha256": "3a00cc9dea647a199796cc89621aa2008783ede542d54a96e04df048b692e4ca"
     }
   }
 }

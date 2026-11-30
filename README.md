@@ -6,7 +6,7 @@ Aplicativo para **Windows** e **Mac** que controla as **entradas** (vendas) e as
 busca, recibos, relatórios em PDF e planilhas do Excel geradas automaticamente. Tem dois modos, com dados
 separados: **🏢 Empresa** e **🏠 Familiar** (as finanças da casa).
 
-**Versão atual: 1.0.8** (30/11/2026): abre mais rápido no Windows, números no mesmo padrão (30% / 30,20%) e janela de adicionar item sem botões cortados
+**Versão atual: 1.0.9** (30/11/2026): 🛠️ ordens de serviço, 📝 orçamentos e 🔒 estoque reservado
 
 ## Download
 
@@ -14,9 +14,9 @@ A versão mais recente fica na pasta [`versao`](versao). **Baixe o arquivo do se
 
 | Arquivo | Sistema |
 |---|---|
-| [Instalador_GestaoFinanceira_1.0.8.exe](https://raw.githubusercontent.com/Formatec-informatica/gestao-financeira/main/versao/Instalador_GestaoFinanceira_1.0.8.exe) | 🪟 **Windows** 10 ou 11, 64 bits: instala ou atualiza o programa |
-| [Instalador_GestaoFinanceira_Mac_1.0.8_arm64.pkg](https://raw.githubusercontent.com/Formatec-informatica/gestao-financeira/main/versao/Instalador_GestaoFinanceira_Mac_1.0.8_arm64.pkg) | 🍎 **Mac com chip Apple** (M1, M2, M3, M4...) |
-| [Instalador_GestaoFinanceira_Mac_1.0.8_x86_64.pkg](https://raw.githubusercontent.com/Formatec-informatica/gestao-financeira/main/versao/Instalador_GestaoFinanceira_Mac_1.0.8_x86_64.pkg) | 🍎 **Mac com processador Intel** |
+| [GestaoFinanceira_v1.0.9.exe](https://raw.githubusercontent.com/Formatec-informatica/gestao-financeira/main/versao/GestaoFinanceira_v1.0.9.exe) | 🪟 **Windows** 10 ou 11, 64 bits: instala ou atualiza o programa |
+| [GestaoFinanceira_v1.0.9_Mac_ChipApple.pkg](https://raw.githubusercontent.com/Formatec-informatica/gestao-financeira/main/versao/GestaoFinanceira_v1.0.9_Mac_ChipApple.pkg) | 🍎 **Mac com chip Apple** (M1, M2, M3, M4...) |
+| [GestaoFinanceira_v1.0.9_Mac_Intel.pkg](https://raw.githubusercontent.com/Formatec-informatica/gestao-financeira/main/versao/GestaoFinanceira_v1.0.9_Mac_Intel.pkg) | 🍎 **Mac com processador Intel** |
 
 > 🍎 **Qual é o meu Mac?** Menu  › **Sobre este Mac**: aparece "Chip Apple M..." (baixe o `arm64`) ou "Processador Intel" (baixe o `x86_64`).
 
