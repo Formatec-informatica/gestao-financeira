@@ -1,9 +1,9 @@
 {
-  "versao": "2.1",
-  "data": "03/12/2026",
-  "notas": "Gestão Financeira 2.1\n- Anexos: comprovantes em PDF ou foto em Contas a pagar/receber e em Entradas e Saídas\n- Recibo de entrega por WhatsApp com prévia antes de enviar\n- Modo Familiar: limite mensal por categoria, conta fixa todo mês e telas mais enxutas\n- Escolha do modo (Empresa ou Familiar) na primeira abertura e no login",
+  "versao": "2.2",
+  "data": "04/12/2026",
+  "notas": "Gestão Financeira 2.2\n- Importar o extrato do banco (OFX, CSV, Excel) e a fatura do cartão\n- Exportar lançamentos em Excel, CSV ou OFX\n- Regras de categoria pela descrição\n- Modo Empresa: Visão geral, contas fixas, orçamento por categoria, previsão do mês e Cartões\n- Modo Familiar com cara de casa: Início do mês, metas, cartão com fatura e mais\n- Rede também no modo Familiar e troca de modo sem fechar a tela\n- Traduções completas em inglês e espanhol",
   "instalador": {
-    "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v2.1/GestaoFinanceira_v2.1.exe",
-    "sha256": "27295dc9feeaaeaffe0979d568731a188ab3db43e3a375670fd4ec757c0b70cf"
+    "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v2.2/GestaoFinanceira_v2.2.exe",
+    "sha256": "7992aede8e57667a8f0d42afb40520c5a5ba5370b710eaccabcc427131ad84e2"
   }
 }
