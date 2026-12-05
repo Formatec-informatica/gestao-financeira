@@ -1,9 +1,9 @@
 {
-  "versao": "2.3",
-  "data": "04/12/2026",
-  "notas": "Gestão Financeira 2.3\n- Contas e carteiras: saldo de cada conta, poupança e dinheiro em casa (modo Familiar)\n- Despesas para o Imposto de Renda em PDF e Excel\n- Dívidas e financiamentos: quanto deve, parcelas que faltam e juros\n- Lista de compras, dividir despesas entre pessoas e mesada dos filhos\n- Avisos de vencimento no Windows\n- Ícone 👨/👩 pelo nome em todos os campos de pessoa",
+  "versao": "2.4",
+  "data": "05/12/2026",
+  "notas": "Gestão Financeira 2.4\n- Categorias nas receitas (modo Familiar), com a tela Receitas por categoria\n- Na Nova receita, o campo Pagamento virou Recebimento\n- Botão direito: em cima de um item mostra o que dá para fazer com ele\n- Troca de modo mais rápida e sem a janela fechar\n- Aviso do Caps Lock ativado/desativado",
   "instalador": {
-    "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v2.3/GestaoFinanceira_v2.3.exe",
-    "sha256": "a50a1fcb69c063e61be28babb5e1dd9160601efae4d172573e89df966df5596f"
+    "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v2.4/GestaoFinanceira_v2.4.exe",
+    "sha256": "69636d11e6ec01c19d3ffa93562bd041b2efbd7efb99dcda45491738e7cfcee6"
   }
 }
