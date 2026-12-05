@@ -6,7 +6,7 @@ Aplicativo para **Windows** e **Mac** que controla as **entradas** (vendas) e as
 busca, recibos, relatórios em PDF e planilhas do Excel geradas automaticamente. Tem dois modos, com dados
 separados: **🏢 Empresa** e **🏠 Familiar** (as finanças da casa).
 
-**Versão atual: 2.2** (04/12/2026, Windows): extrato do banco (OFX, CSV, Excel) e fatura do cartão, exportar em Excel/CSV/OFX, regras de categoria, Visão geral, contas fixas e orçamento no modo Empresa, modo Familiar com cara de casa, rede no modo Familiar e troca de modo sem fechar a tela. Mac: 1.0.9
+**Versão atual: 2.3** (04/12/2026, Windows): no modo Familiar, contas e carteiras com saldo, despesas para o Imposto de Renda, dívidas e financiamentos, lista de compras, dividir despesas, mesada dos filhos e avisos de vencimento no Windows. Mac: 1.0.9
 
 ## Download
 
@@ -14,7 +14,7 @@ separados: **🏢 Empresa** e **🏠 Familiar** (as finanças da casa).
 
 | Arquivo | Sistema |
 |---|---|
-| [GestaoFinanceira_v2.2.exe](https://github.com/Formatec-informatica/gestao-financeira/releases/download/v2.2/GestaoFinanceira_v2.2.exe) | 🪟 **Windows** 10 ou 11, 64 bits: instala ou atualiza o programa (versão **2.2**) |
+| [GestaoFinanceira_v2.3.exe](https://github.com/Formatec-informatica/gestao-financeira/releases/download/v2.3/GestaoFinanceira_v2.3.exe) | 🪟 **Windows** 10 ou 11, 64 bits: instala ou atualiza o programa (versão **2.3**) |
 | [GestaoFinanceira_v1.0.9_Mac_ChipApple.pkg](https://raw.githubusercontent.com/Formatec-informatica/gestao-financeira/main/versao/GestaoFinanceira_v1.0.9_Mac_ChipApple.pkg) | 🍎 **Mac com chip Apple** (M1, M2, M3, M4...), versão **1.0.9** |
 | [GestaoFinanceira_v1.0.9_Mac_Intel.pkg](https://raw.githubusercontent.com/Formatec-informatica/gestao-financeira/main/versao/GestaoFinanceira_v1.0.9_Mac_Intel.pkg) | 🍎 **Mac com processador Intel**, versão **1.0.9** |
 
@@ -43,6 +43,7 @@ O SHA-256 de cada arquivo está em [`versao/SHA256SUMS.txt`](versao/SHA256SUMS.t
 - 📊 **Visão geral** do mês, **contas fixas** que chegam sozinhas, **orçamento por categoria** e **previsão do mês**.
 - 🏦 **Extrato do banco** (OFX, CSV, Excel) e **fatura do cartão** importados, e lançamentos **exportados** em Excel, CSV ou OFX.
 - 🌐 **Vários computadores** na mesma rede, na loja ou em casa, cada pessoa com o seu login.
+- 🏠 **Para a casa:** saldo de cada conta e carteira, dívidas e financiamentos, despesas para o Imposto de Renda, lista de compras, divisão de despesas, mesada dos filhos e aviso de vencimento no Windows.
 
 **Precificação, Estoque e Cadastro**
 - 🏷️ **Precificação** pelo markup, com sugestões de produtos e serviços por área de atuação.

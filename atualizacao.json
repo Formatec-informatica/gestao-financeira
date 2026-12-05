@@ -1,9 +1,9 @@
 {
-  "versao": "2.2",
+  "versao": "2.3",
   "data": "04/12/2026",
-  "notas": "Gestão Financeira 2.2\n- Importar o extrato do banco (OFX, CSV, Excel) e a fatura do cartão\n- Exportar lançamentos em Excel, CSV ou OFX\n- Regras de categoria pela descrição\n- Modo Empresa: Visão geral, contas fixas, orçamento por categoria, previsão do mês e Cartões\n- Modo Familiar com cara de casa: Início do mês, metas, cartão com fatura e mais\n- Rede também no modo Familiar e troca de modo sem fechar a tela\n- Traduções completas em inglês e espanhol",
+  "notas": "Gestão Financeira 2.3\n- Contas e carteiras: saldo de cada conta, poupança e dinheiro em casa (modo Familiar)\n- Despesas para o Imposto de Renda em PDF e Excel\n- Dívidas e financiamentos: quanto deve, parcelas que faltam e juros\n- Lista de compras, dividir despesas entre pessoas e mesada dos filhos\n- Avisos de vencimento no Windows\n- Ícone 👨/👩 pelo nome em todos os campos de pessoa",
   "instalador": {
-    "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v2.2/GestaoFinanceira_v2.2.exe",
-    "sha256": "7992aede8e57667a8f0d42afb40520c5a5ba5370b710eaccabcc427131ad84e2"
+    "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v2.3/GestaoFinanceira_v2.3.exe",
+    "sha256": "a50a1fcb69c063e61be28babb5e1dd9160601efae4d172573e89df966df5596f"
   }
 }
