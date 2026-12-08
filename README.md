@@ -6,7 +6,7 @@ Aplicativo para **Windows** e **Mac** que controla as **entradas** (vendas) e as
 busca, recibos, relatórios em PDF e planilhas do Excel geradas automaticamente. Tem dois modos, com dados
 separados: **🏢 Empresa** e **🏠 Familiar** (as finanças da casa).
 
-**Versão atual: 2.4** (05/12/2026, Windows): categorias nas receitas do modo Familiar (com a tela Receitas por categoria), menu do botão direito com as ações de cada item, troca de modo mais rápida e sem a janela fechar, e aviso do Caps Lock. Mac: 1.0.9
+**Versão atual: 2.5** (08/12/2026, Windows): Excluir e Ver anexos no botão direito, Orçamentos e Ordens de serviço com aba Excluídos, Nova entrada/saída com observações, WhatsApp e endereço, Estoque reorganizado, anexar arquivos de até 50 MB e, no modo Familiar, manutenções, despensa e cotações. Mac: 1.0.9
 
 ## Download
 
@@ -14,7 +14,7 @@ separados: **🏢 Empresa** e **🏠 Familiar** (as finanças da casa).
 
 | Arquivo | Sistema |
 |---|---|
-| [GestaoFinanceira_v2.4.exe](https://github.com/Formatec-informatica/gestao-financeira/releases/download/v2.4/GestaoFinanceira_v2.4.exe) | 🪟 **Windows** 10 ou 11, 64 bits: instala ou atualiza o programa (versão **2.4**) |
+| [GestaoFinanceira_v2.5.exe](https://github.com/Formatec-informatica/gestao-financeira/releases/download/v2.5/GestaoFinanceira_v2.5.exe) | 🪟 **Windows** 10 ou 11, 64 bits: instala ou atualiza o programa (versão **2.5**) |
 | [GestaoFinanceira_v1.0.9_Mac_ChipApple.pkg](https://raw.githubusercontent.com/Formatec-informatica/gestao-financeira/main/versao/GestaoFinanceira_v1.0.9_Mac_ChipApple.pkg) | 🍎 **Mac com chip Apple** (M1, M2, M3, M4...), versão **1.0.9** |
 | [GestaoFinanceira_v1.0.9_Mac_Intel.pkg](https://raw.githubusercontent.com/Formatec-informatica/gestao-financeira/main/versao/GestaoFinanceira_v1.0.9_Mac_Intel.pkg) | 🍎 **Mac com processador Intel**, versão **1.0.9** |
 

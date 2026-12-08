@@ -1,9 +1,9 @@
 {
-  "versao": "2.4",
-  "data": "05/12/2026",
-  "notas": "Gestão Financeira 2.4\n- Categorias nas receitas (modo Familiar), com a tela Receitas por categoria\n- Na Nova receita, o campo Pagamento virou Recebimento\n- Botão direito: em cima de um item mostra o que dá para fazer com ele\n- Troca de modo mais rápida e sem a janela fechar\n- Aviso do Caps Lock ativado/desativado",
+  "versao": "2.5",
+  "data": "08/12/2026",
+  "notas": "Gestão Financeira 2.5\n- Excluir e Ver anexos agora ficam no botão direito do item\n- Orçamentos e Ordens de serviço com aba Excluídos, validade ao lado da data e várias linhas escolhidas\n- Nova entrada/saída com observações, novo cadastro ao lado do cliente, WhatsApp e endereço\n- Estoque reorganizado, Quem comprou e Mostrar mais colunas\n- Anexar arquivo de até 50 MB em Entradas e Saídas\n- Modo Familiar: manutenções da casa e do carro, despensa e remédios, cotações\n- Um único programa aberto",
   "instalador": {
-    "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v2.4/GestaoFinanceira_v2.4.exe",
-    "sha256": "69636d11e6ec01c19d3ffa93562bd041b2efbd7efb99dcda45491738e7cfcee6"
+    "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v2.5/GestaoFinanceira_v2.5.exe",
+    "sha256": "9079e4168fc88486cc07f5519b222d97f60dec7beaed76a39ec5d758baad0bda"
   }
 }
