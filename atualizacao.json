@@ -1,19 +1,19 @@
 {
-  "versao": "2.6",
+  "versao": "2.7",
   "data": "09/12/2026",
-  "notas": "Gestão Financeira 2.6\n- Precificação dentro do Estoque (botão laranja entre Estoque e Adicionar)\n- Janela menor ao abrir, com o nome completo de Contas a pagar/receber\n- Fiado aparece claro na coluna Tipo das Contas\n- Modo Familiar: as Finanças da família abrem no Início",
+  "notas": "Gestão Financeira 2.7\n- Rede: o terminal conecta ao principal mesmo com versão diferente e se atualiza sozinho\n- Login em \"Trabalhar sem conexão\" funcionando\n- Notebook: Contas a pagar/receber completo, Início do modo Familiar sem cortes e Despesas por categoria com o nome inteiro",
   "instalador": {
-    "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v2.6/GestaoFinanceira_v2.6.exe",
-    "sha256": "cb9a3ab115605d5d3976102f075fa1f173404f5dca249d9582ad34616ea49b60"
+    "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v2.7/GestaoFinanceira_v2.7.exe",
+    "sha256": "02a4cfb35d8fc5f66ab798b7f71243ff2c8400e08b1aacc0f1ade6637508f5ce"
   },
   "mac": {
     "arm64": {
-      "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v2.6/GestaoFinanceira_v2.6_Mac_ChipApple.pkg",
-      "sha256": "82f1f5f5ded53ac56cc02662a90c98e90e043237e0a6b0dbfb514a927dd0484d"
+      "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v2.7/GestaoFinanceira_v2.7_Mac_ChipApple.pkg",
+      "sha256": "024981e2f89423d7ebf05a7f60478c8bc9740fb37d8eedfc552da5f7c91adaf9"
     },
     "x86_64": {
-      "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v2.6/GestaoFinanceira_v2.6_Mac_Intel.pkg",
-      "sha256": "f16faf079964cf895f94a6d57bedf6cdc7a44b43525f34b69bfe19995a57c5a6"
+      "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v2.7/GestaoFinanceira_v2.7_Mac_Intel.pkg",
+      "sha256": "64d1a1cd3f149465b3c42995c46bfd86a561471776fb26d87bc03690e50f21af"
     }
   }
 }
