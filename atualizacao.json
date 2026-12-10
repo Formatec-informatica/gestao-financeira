@@ -1,19 +1,19 @@
 {
-  "versao": "2.7",
-  "data": "09/12/2026",
-  "notas": "Gestão Financeira 2.7\n- Rede: o terminal conecta ao principal mesmo com versão diferente e se atualiza sozinho\n- Login em \"Trabalhar sem conexão\" funcionando\n- Notebook: Contas a pagar/receber completo, Início do modo Familiar sem cortes e Despesas por categoria com o nome inteiro",
+  "versao": "2.8",
+  "data": "10/12/2026",
+  "notas": "Gestão Financeira 2.8\n- Impressora de cupom (bobina 80 ou 58 mm) detectada sozinha, e formato de cupom também em impressora comum\n- Orçamento e ordem de serviço sem o campo Situação, e validade na ordem de serviço\n- Aviso da validade de orçamentos e OS ao abrir o programa e nas notificações do Windows\n- O programa continua aberto perto do relógio para mandar os avisos",
   "instalador": {
-    "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v2.7/GestaoFinanceira_v2.7.exe",
-    "sha256": "02a4cfb35d8fc5f66ab798b7f71243ff2c8400e08b1aacc0f1ade6637508f5ce"
+    "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v2.8/GestaoFinanceira_v2.8.exe",
+    "sha256": "86171a4f95feb92d93128f5d6cdf154cde26624f0e30a27217d81108869329b2"
   },
   "mac": {
     "arm64": {
-      "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v2.7/GestaoFinanceira_v2.7_Mac_ChipApple.pkg",
-      "sha256": "024981e2f89423d7ebf05a7f60478c8bc9740fb37d8eedfc552da5f7c91adaf9"
+      "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v2.8/GestaoFinanceira_v2.8_Mac_ChipApple.pkg",
+      "sha256": "80e1bfa0d362a643293c53f005f11057cfe4a2d4eeab187bb8127576d3447d41"
     },
     "x86_64": {
-      "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v2.7/GestaoFinanceira_v2.7_Mac_Intel.pkg",
-      "sha256": "64d1a1cd3f149465b3c42995c46bfd86a561471776fb26d87bc03690e50f21af"
+      "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v2.8/GestaoFinanceira_v2.8_Mac_Intel.pkg",
+      "sha256": "5674e2855c81e33ce1b42ed79cbfbb0e632d2dce959e6f6b6f47b72875761de4"
     }
   }
 }
