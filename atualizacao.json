@@ -4,16 +4,16 @@
   "notas": "Gestão Financeira 2.8\n- Impressora de cupom (bobina 80 ou 58 mm) detectada sozinha, e formato de cupom também em impressora comum\n- Orçamento e ordem de serviço sem o campo Situação, e validade na ordem de serviço\n- Aviso da validade de orçamentos e OS ao abrir o programa e nas notificações do Windows\n- O programa continua aberto perto do relógio para mandar os avisos",
   "instalador": {
     "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v2.8/GestaoFinanceira_v2.8.exe",
-    "sha256": "86171a4f95feb92d93128f5d6cdf154cde26624f0e30a27217d81108869329b2"
+    "sha256": "6e8625f4160abb0e5d421274c575937b2131df3ea447e9a9332cbc4602c0e464"
   },
   "mac": {
     "arm64": {
       "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v2.8/GestaoFinanceira_v2.8_Mac_ChipApple.pkg",
-      "sha256": "80e1bfa0d362a643293c53f005f11057cfe4a2d4eeab187bb8127576d3447d41"
+      "sha256": "9a632109fb9c13137c76ca346185a566c9f6b56a9dc0a1af11b24ce04447ec79"
     },
     "x86_64": {
       "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v2.8/GestaoFinanceira_v2.8_Mac_Intel.pkg",
-      "sha256": "5674e2855c81e33ce1b42ed79cbfbb0e632d2dce959e6f6b6f47b72875761de4"
+      "sha256": "455f11924491a8b75c95ac02c284466d0b8e4f7dfad086c29a95efef944e2b5f"
     }
   }
 }
