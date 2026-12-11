@@ -1,0 +1,171 @@
+1
+00:00:00,500 --> 00:00:05,252
+Neste vídeo, você vai ver o que é a
+LGPD, o que ela pede da sua empresa,
+
+2
+00:00:05,552 --> 00:00:08,481
+e como o Gestão Financeira
+ajuda a cumprir a lei.
+
+3
+00:00:09,631 --> 00:00:16,885
+A LGPD, Lei Geral de Proteção de Dados
+Pessoais, é a lei número 13.709, de 2018.
+
+4
+00:00:17,185 --> 00:00:25,646
+Ela vale para toda empresa que guarda dados pessoais, como o nome, o CPF, o telefone e o
+endereço dos clientes, inclusive no computador.
+
+5
+00:00:25,946 --> 00:00:32,249
+Na lei, a sua empresa é a controladora: é ela quem decide o que fazer com esses dados, e
+responde por eles.
+
+6
+00:00:33,249 --> 00:00:38,293
+O artigo sexto traz os princípios. Os
+mais importantes para o dia a dia são:
+
+7
+00:00:38,593 --> 00:00:44,384
+necessidade, guardar só o que precisa;
+transparência, explicar ao cliente o uso dos dados;
+
+8
+00:00:44,684 --> 00:00:49,665
+e segurança e prevenção, proteger os dados
+antes que alguém acesse sem autorização.
+
+9
+00:00:50,665 --> 00:00:59,967
+Pelo artigo 18, o cliente pode pedir, a qualquer momento, para saber quais dados você tem
+dele, corrigir o que estiver errado, e apagar o que não for necessário.
+
+10
+00:01:00,967 --> 00:01:06,992
+O artigo 46 pede medidas de segurança contra acessos não autorizados, perda ou
+vazamento.
+
+11
+00:01:07,292 --> 00:01:14,387
+E quem descumpre a lei pode receber advertência, ou multa de até dois por cento do
+faturamento, aplicada pela ANPD.
+
+12
+00:01:15,387 --> 00:01:19,545
+Agora veja como o Gestão Financeira
+ajuda a sua empresa a cumprir a lei.
+
+13
+00:01:19,845 --> 00:01:26,687
+No menu Ferramentas, a opção Privacidade e LGPD explica, de forma clara, como o
+programa trata os dados.
+
+14
+00:01:27,687 --> 00:01:35,483
+Ela mostra o que o programa guarda, e onde: só neste computador, ou no computador
+principal da rede, com os dados criptografados.
+
+15
+00:01:35,783 --> 00:01:46,144
+Nada é enviado para a Formatec. A internet só é usada para ver se há versão nova, buscar
+endereço pelo CEP e dados de empresa pelo CNPJ, e abrir o WhatsApp.
+
+16
+00:01:47,144 --> 00:01:58,447
+No final, estão as boas práticas da sua empresa: cadastrar só o necessário, informar ao
+cliente quando ele pedir, apagar o cadastro quando ele solicitar, e dar a cada funcionário o
+seu próprio usuário.
+
+17
+00:01:59,447 --> 00:02:07,575
+Na versão 2.9, o banco de dados e os backups ficam criptografados. Se alguém copiar o
+arquivo, não consegue ler.
+
+18
+00:02:07,875 --> 00:02:16,275
+Para abrir um backup em outro computador, o programa pede a chave dos dados. Guarde
+essa chave em lugar seguro, fora deste computador.
+
+19
+00:02:16,575 --> 00:02:21,910
+Ela também fica no menu Ferramentas, em Chave dos dados, e só o administrador pode
+ver.
+
+20
+00:02:22,910 --> 00:02:31,449
+As senhas dos usuários agora precisam ser fortes: pelo menos oito caracteres, com letra
+maiúscula, minúscula, número e caractere especial.
+
+21
+00:02:31,749 --> 00:02:35,413
+Enquanto a senha não atende às
+regras, a lista fica em vermelho.
+
+22
+00:02:36,413 --> 00:02:41,487
+Quando todas as regras são atendidas, a
+lista fica verde, e a senha pode ser salva.
+
+23
+00:02:42,487 --> 00:02:47,712
+Depois de cinco senhas erradas, o login daquele usuário fica bloqueado por alguns
+minutos.
+
+24
+00:02:48,012 --> 00:02:51,000
+Isso impede que alguém fique
+tentando adivinhar a senha.
+
+25
+00:02:52,000 --> 00:02:59,688
+A planilha do Excel, que pode ser enviada ou copiada, agora sai sem CPF, telefone, e-mail e
+endereço dos clientes.
+
+26
+00:02:59,988 --> 00:03:08,128
+Se a sua empresa precisar desses dados na planilha, ligue a opção Incluir CPF, telefone e
+endereço na planilha, no menu Ferramentas.
+
+27
+00:03:09,128 --> 00:03:14,359
+Quando um cliente pedir para apagar os dados dele, exclua o cadastro em Cadastro,
+Cliente.
+
+28
+00:03:14,659 --> 00:03:19,709
+Os cadastros excluídos ficam em Excluídos,
+e lá também podem ser apagados de vez.
+
+29
+00:03:20,709 --> 00:03:28,313
+Dê a cada funcionário o seu próprio usuário, com o perfil e as permissões certas. Assim,
+cada um vê só o que precisa.
+
+30
+00:03:28,613 --> 00:03:33,557
+E, ao sair do computador, use Trocar
+usuário, para ninguém usar o seu acesso.
+
+31
+00:03:34,557 --> 00:03:40,566
+Na rede da loja, a conexão entre os computadores agora é criptografada, com o código de
+conexão.
+
+32
+00:03:40,866 --> 00:03:45,867
+E o login dos terminais é conferido pelo
+computador principal, onde ficam os dados.
+
+33
+00:03:47,017 --> 00:03:54,691
+Pronto! Agora você sabe o que a LGPD pede, e como o Gestão Financeira protege os dados
+da sua empresa e dos seus clientes.
+
+34
+00:03:54,991 --> 00:03:59,151
+Este vídeo é informativo e não
+substitui a orientação de um advogado.
+
