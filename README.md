@@ -6,17 +6,17 @@ Aplicativo para **Windows** e **Mac** que controla as **entradas** (vendas) e as
 busca, recibos, relatórios em PDF e planilhas do Excel geradas automaticamente. Tem dois modos, com dados
 separados: **🏢 Empresa** e **🏠 Familiar** (as finanças da casa).
 
-**Versão atual: 2.8** (10/12/2026, Windows e Mac): impressora de cupom (bobina de 80 ou 58 mm) detectada sozinha e formato de cupom também numa impressora comum, orçamento e ordem de serviço sem o campo Situação, validade na ordem de serviço com aviso ao abrir o programa e nas notificações do Windows, e o programa continua aberto perto do relógio.
+**Versão atual: 2.9** (11/12/2026, Windows e Mac): dados e backups criptografados, senha forte com bloqueio de tentativas, rede mais segura (código de conexão novo, com 16 letras e números, em cada terminal), planilha do Excel sem dados pessoais e aviso de privacidade (LGPD), e correções em Contas a pagar/receber e na Nova venda.
 
 ## Download
 
-**Baixe o arquivo do seu sistema.** O instalador do Windows (155 MB, acima do limite de 100 MB dos arquivos do repositório) e os do Mac ficam na página [Releases](https://github.com/Formatec-informatica/gestao-financeira/releases).
+**Baixe o arquivo do seu sistema.** O instalador do Windows (161 MB, acima do limite de 100 MB dos arquivos do repositório) e os do Mac ficam na página [Releases](https://github.com/Formatec-informatica/gestao-financeira/releases).
 
 | Arquivo | Sistema |
 |---|---|
-| [GestaoFinanceira_v2.8.exe](https://github.com/Formatec-informatica/gestao-financeira/releases/download/v2.8/GestaoFinanceira_v2.8.exe) | 🪟 **Windows** 10 ou 11, 64 bits: instala ou atualiza o programa (versão **2.8**) |
-| [GestaoFinanceira_v2.8_Mac_ChipApple.pkg](https://github.com/Formatec-informatica/gestao-financeira/releases/download/v2.8/GestaoFinanceira_v2.8_Mac_ChipApple.pkg) | 🍎 **Mac com chip Apple** (M1, M2, M3, M4...), versão **2.8** |
-| [GestaoFinanceira_v2.8_Mac_Intel.pkg](https://github.com/Formatec-informatica/gestao-financeira/releases/download/v2.8/GestaoFinanceira_v2.8_Mac_Intel.pkg) | 🍎 **Mac com processador Intel**, versão **2.8** |
+| [GestaoFinanceira_v2.9.exe](https://github.com/Formatec-informatica/gestao-financeira/releases/download/v2.9/GestaoFinanceira_v2.9.exe) | 🪟 **Windows** 10 ou 11, 64 bits: instala ou atualiza o programa (versão **2.9**) |
+| [GestaoFinanceira_v2.9_Mac_ChipApple.pkg](https://github.com/Formatec-informatica/gestao-financeira/releases/download/v2.9/GestaoFinanceira_v2.9_Mac_ChipApple.pkg) | 🍎 **Mac com chip Apple** (M1, M2, M3, M4...), versão **2.9** |
+| [GestaoFinanceira_v2.9_Mac_Intel.pkg](https://github.com/Formatec-informatica/gestao-financeira/releases/download/v2.9/GestaoFinanceira_v2.9_Mac_Intel.pkg) | 🍎 **Mac com processador Intel**, versão **2.9** |
 
 > 🍎 **Qual é o meu Mac?** Menu  › **Sobre este Mac**: aparece "Chip Apple M..." (baixe o `_Mac_ChipApple`) ou "Processador Intel" (baixe o `_Mac_Intel`).
 
@@ -62,6 +62,9 @@ O SHA-256 de cada arquivo está em [`versao/SHA256SUMS.txt`](versao/SHA256SUMS.t
 - Backup e restauração manuais, para levar os dados a outro computador.
 - **Desfazer e refazer** (Ctrl+Z / Ctrl+Y), **Histórico de alterações** e aba **Excluídos** para restaurar o que foi apagado.
 - Ao atualizar ou desinstalar, os dados **não são apagados**.
+- 🔐 **Dados e backups criptografados** (desde a 2.9): para abrir um backup em outro computador, o programa pede a **chave dos dados**, que o administrador vê em ⚙️ Ferramentas › 🔑 Chave dos dados. Guarde-a fora do computador.
+- 🔑 **Senha forte** e bloqueio depois de 5 senhas erradas; na rede, a conexão é criptografada e o login é conferido pelo computador principal.
+- 🛡️ Nada é enviado para a Formatec: os dados ficam só no seu computador (veja ⚙️ Ferramentas › 🛡️ Privacidade e LGPD).
 
 ## Idiomas e tema
 
