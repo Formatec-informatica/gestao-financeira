@@ -1,19 +1,19 @@
 {
-  "versao": "2.8",
-  "data": "10/12/2026",
-  "notas": "Gestão Financeira 2.8\n- Impressora de cupom (bobina 80 ou 58 mm) detectada sozinha, e formato de cupom também em impressora comum\n- Orçamento e ordem de serviço sem o campo Situação, e validade na ordem de serviço\n- Aviso da validade de orçamentos e OS ao abrir o programa e nas notificações do Windows\n- O programa continua aberto perto do relógio para mandar os avisos",
+  "versao": "2.9",
+  "data": "11/12/2026",
+  "notas": "Gestão Financeira 2.9\n- Dados e backups criptografados (chave dos dados em Ferramentas)\n- Senha forte para senhas novas e bloqueio depois de 5 senhas erradas\n- Rede mais segura: digite o código de conexão novo (16 letras e números) em cada terminal\n- Planilha do Excel sem dados pessoais e aviso de Privacidade (LGPD)\n- 1 clique no título da coluna ordena e 2 cliques abrem o filtro\n- Correções em Contas a pagar/receber e na Nova venda",
   "instalador": {
-    "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v2.8/GestaoFinanceira_v2.8.exe",
-    "sha256": "6e8625f4160abb0e5d421274c575937b2131df3ea447e9a9332cbc4602c0e464"
+    "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v2.9/GestaoFinanceira_v2.9.exe",
+    "sha256": "cf95074147bbbd88a8d10bfe0227db4cfea35f206ad3a24dbf752e3c4e917a25"
   },
   "mac": {
     "arm64": {
-      "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v2.8/GestaoFinanceira_v2.8_Mac_ChipApple.pkg",
-      "sha256": "9a632109fb9c13137c76ca346185a566c9f6b56a9dc0a1af11b24ce04447ec79"
+      "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v2.9/GestaoFinanceira_v2.9_Mac_ChipApple.pkg",
+      "sha256": "50a79a6f31ba94426abc7790d64a7d9eb3ef184039adabd25d73e81c21dc67b6"
     },
     "x86_64": {
-      "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v2.8/GestaoFinanceira_v2.8_Mac_Intel.pkg",
-      "sha256": "455f11924491a8b75c95ac02c284466d0b8e4f7dfad086c29a95efef944e2b5f"
+      "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v2.9/GestaoFinanceira_v2.9_Mac_Intel.pkg",
+      "sha256": "d10d39504dca321f6a277a70ea7484df0c5909d17aea3b0677b46f9a7e960915"
     }
   }
 }
