@@ -1,19 +1,19 @@
 {
-  "versao": "2.9",
-  "data": "11/12/2026",
-  "notas": "Gestão Financeira 2.9\n- Dados e backups criptografados (chave dos dados em Ferramentas)\n- Senha forte para senhas novas e bloqueio depois de 5 senhas erradas\n- Rede mais segura: digite o código de conexão novo (16 letras e números) em cada terminal\n- Planilha do Excel sem dados pessoais e aviso de Privacidade (LGPD)\n- 1 clique no título da coluna ordena e 2 cliques abrem o filtro\n- Correções em Contas a pagar/receber e na Nova venda",
+  "versao": "3.0",
+  "data": "12/12/2026",
+  "notas": "Gestão Financeira 3.0\n- Nova aba Créditos (modo Empresa): pago adiantado, bônus, brinde, cortesia e prêmio\n- Brindes de produto reservam e baixam o estoque, sem mudar o preço\n- Orçamento e ordem de serviço: Novo Cadastro ao lado do cliente, WhatsApp e endereço logo abaixo",
   "instalador": {
-    "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v2.9/GestaoFinanceira_v2.9.exe",
-    "sha256": "cf95074147bbbd88a8d10bfe0227db4cfea35f206ad3a24dbf752e3c4e917a25"
+    "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v3.0/GestaoFinanceira_v3.0.exe",
+    "sha256": "2e3a818e554421ed0197877424f7ac748dbf4f02b12e12224e8b95317c334ccb"
   },
   "mac": {
     "arm64": {
-      "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v2.9/GestaoFinanceira_v2.9_Mac_ChipApple.pkg",
-      "sha256": "50a79a6f31ba94426abc7790d64a7d9eb3ef184039adabd25d73e81c21dc67b6"
+      "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v3.0/GestaoFinanceira_v3.0_Mac_ChipApple.pkg",
+      "sha256": "bb3638356d096086eb7582b7f4fbd99a9cd0b59705536cc307da60d47b89de3f"
     },
     "x86_64": {
-      "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v2.9/GestaoFinanceira_v2.9_Mac_Intel.pkg",
-      "sha256": "d10d39504dca321f6a277a70ea7484df0c5909d17aea3b0677b46f9a7e960915"
+      "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v3.0/GestaoFinanceira_v3.0_Mac_Intel.pkg",
+      "sha256": "f46b1d6dc02276ab0918fe2898b90061c2ef362542ab60d784ac8f24557f524b"
     }
   }
 }

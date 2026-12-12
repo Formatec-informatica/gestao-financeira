@@ -6,7 +6,7 @@ Aplicativo para **Windows** e **Mac** que controla as **entradas** (vendas) e as
 busca, recibos, relatórios em PDF e planilhas do Excel geradas automaticamente. Tem dois modos, com dados
 separados: **🏢 Empresa** e **🏠 Familiar** (as finanças da casa).
 
-**Versão atual: 2.9** (11/12/2026, Windows e Mac): dados e backups criptografados, senha forte com bloqueio de tentativas, rede mais segura (código de conexão novo, com 16 letras e números, em cada terminal), planilha do Excel sem dados pessoais e aviso de privacidade (LGPD), e correções em Contas a pagar/receber e na Nova venda.
+**Versão atual: 3.0** (12/12/2026, Windows e Mac): nova aba 🎟️ Créditos no modo Empresa (pago adiantado, bônus, brinde, cortesia e prêmio, com o serviço finalizado no dia em que for feito), brindes que baixam o estoque sem mudar o preço, e cliente com Novo Cadastro, WhatsApp e endereço no orçamento e na ordem de serviço.
 
 ## Download
 
@@ -14,9 +14,9 @@ separados: **🏢 Empresa** e **🏠 Familiar** (as finanças da casa).
 
 | Arquivo | Sistema |
 |---|---|
-| [GestaoFinanceira_v2.9.exe](https://github.com/Formatec-informatica/gestao-financeira/releases/download/v2.9/GestaoFinanceira_v2.9.exe) | 🪟 **Windows** 10 ou 11, 64 bits: instala ou atualiza o programa (versão **2.9**) |
-| [GestaoFinanceira_v2.9_Mac_ChipApple.pkg](https://github.com/Formatec-informatica/gestao-financeira/releases/download/v2.9/GestaoFinanceira_v2.9_Mac_ChipApple.pkg) | 🍎 **Mac com chip Apple** (M1, M2, M3, M4...), versão **2.9** |
-| [GestaoFinanceira_v2.9_Mac_Intel.pkg](https://github.com/Formatec-informatica/gestao-financeira/releases/download/v2.9/GestaoFinanceira_v2.9_Mac_Intel.pkg) | 🍎 **Mac com processador Intel**, versão **2.9** |
+| [GestaoFinanceira_v3.0.exe](https://github.com/Formatec-informatica/gestao-financeira/releases/download/v3.0/GestaoFinanceira_v3.0.exe) | 🪟 **Windows** 10 ou 11, 64 bits: instala ou atualiza o programa (versão **3.0**) |
+| [GestaoFinanceira_v3.0_Mac_ChipApple.pkg](https://github.com/Formatec-informatica/gestao-financeira/releases/download/v3.0/GestaoFinanceira_v3.0_Mac_ChipApple.pkg) | 🍎 **Mac com chip Apple** (M1, M2, M3, M4...), versão **3.0** |
+| [GestaoFinanceira_v3.0_Mac_Intel.pkg](https://github.com/Formatec-informatica/gestao-financeira/releases/download/v3.0/GestaoFinanceira_v3.0_Mac_Intel.pkg) | 🍎 **Mac com processador Intel**, versão **3.0** |
 
 > 🍎 **Qual é o meu Mac?** Menu  › **Sobre este Mac**: aparece "Chip Apple M..." (baixe o `_Mac_ChipApple`) ou "Processador Intel" (baixe o `_Mac_Intel`).
 
