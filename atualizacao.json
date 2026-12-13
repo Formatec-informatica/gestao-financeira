@@ -1,19 +1,9 @@
 {
-  "versao": "3.0",
+  "versao": "3.1",
   "data": "12/12/2026",
-  "notas": "Gestão Financeira 3.0\n- Nova aba Créditos (modo Empresa): pago adiantado, bônus, brinde, cortesia e prêmio\n- Brindes de produto reservam e baixam o estoque, sem mudar o preço\n- Orçamento e ordem de serviço: Novo Cadastro ao lado do cliente, WhatsApp e endereço logo abaixo",
+  "notas": "Gestão Financeira 3.1\n- Editar e excluir categorias (o nome muda em todos os lançamentos)\n- Lupa para localizar e escolher a categoria\n- Repetir todo mês: lance o ano todo de uma vez (os próximos meses vão para Contas)\n- Cartões dentro de Contas a pagar e receber, com a cor do cartão e a coluna Categoria\n- Modo Empresa: aviso do Windows também das contas e faturas que vencem",
   "instalador": {
-    "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v3.0/GestaoFinanceira_v3.0.exe",
-    "sha256": "2e3a818e554421ed0197877424f7ac748dbf4f02b12e12224e8b95317c334ccb"
-  },
-  "mac": {
-    "arm64": {
-      "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v3.0/GestaoFinanceira_v3.0_Mac_ChipApple.pkg",
-      "sha256": "bb3638356d096086eb7582b7f4fbd99a9cd0b59705536cc307da60d47b89de3f"
-    },
-    "x86_64": {
-      "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v3.0/GestaoFinanceira_v3.0_Mac_Intel.pkg",
-      "sha256": "f46b1d6dc02276ab0918fe2898b90061c2ef362542ab60d784ac8f24557f524b"
-    }
+    "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v3.1/GestaoFinanceira_v3.1.exe",
+    "sha256": "e95599df70db41800812ef975f27e08916b9046f05a7a2bf8818ab38006efff2"
   }
 }
