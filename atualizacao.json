@@ -1,9 +1,9 @@
 {
-  "versao": "3.1",
-  "data": "12/12/2026",
-  "notas": "Gestão Financeira 3.1\n- Editar e excluir categorias (o nome muda em todos os lançamentos)\n- Lupa para localizar e escolher a categoria\n- Repetir todo mês: lance o ano todo de uma vez (os próximos meses vão para Contas)\n- Cartões dentro de Contas a pagar e receber, com a cor do cartão e a coluna Categoria\n- Modo Empresa: aviso do Windows também das contas e faturas que vencem",
+  "versao": "3.2",
+  "data": "13/12/2026",
+  "notas": "Gestão Financeira 3.2\n- Importar clientes, fornecedores, produtos e serviços de uma planilha\n- Lê o Excel antigo .xls (e .xlsb) em todas as importações\n- Mensagens do WhatsApp editáveis (orçamento, OS, recibo, cobrança)\n- Despesas por categoria dentro de Contas a pagar e receber\n- Botões de Contas numa linha só",
   "instalador": {
-    "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v3.1/GestaoFinanceira_v3.1.exe",
-    "sha256": "e95599df70db41800812ef975f27e08916b9046f05a7a2bf8818ab38006efff2"
+    "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v3.2/GestaoFinanceira_v3.2.exe",
+    "sha256": "3f7bb2e356692b07980b172c1945dc19adaa42e7d36c032c57da40c6a3a3a1c8"
   }
 }
