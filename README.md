@@ -6,7 +6,7 @@ Aplicativo para **Windows** e **Mac** que controla as **entradas** (vendas) e as
 busca, recibos, relatórios em PDF e planilhas do Excel geradas automaticamente. Tem dois modos, com dados
 separados: **🏢 Empresa** e **🏠 Familiar** (as finanças da casa).
 
-**Versão atual: 3.1** (12/12/2026, Windows): editar e excluir categorias, lupa para escolher a categoria, repetir o lançamento todo mês (o ano todo de uma vez), cartões dentro de Contas a pagar e receber com a cor de cada cartão e a coluna Categoria, e no modo Empresa o aviso do Windows também das contas e faturas que vencem. **Mac: continua na versão 3.0.**
+**Versão atual: 3.2** (13/12/2026, Windows): importar clientes, fornecedores, produtos e serviços de uma planilha (de qualquer programa), leitura do Excel antigo .xls em todas as importações, mensagens do WhatsApp editáveis (orçamento, OS, recibo, cobrança...) e 🗂️ Despesas por categoria dentro de Contas a pagar e receber. **Mac: continua na versão 3.0.**
 
 ## Download
 
@@ -14,7 +14,7 @@ separados: **🏢 Empresa** e **🏠 Familiar** (as finanças da casa).
 
 | Arquivo | Sistema |
 |---|---|
-| [GestaoFinanceira_v3.1.exe](https://github.com/Formatec-informatica/gestao-financeira/releases/download/v3.1/GestaoFinanceira_v3.1.exe) | 🪟 **Windows** 10 ou 11, 64 bits: instala ou atualiza o programa (versão **3.1**) |
+| [GestaoFinanceira_v3.2.exe](https://github.com/Formatec-informatica/gestao-financeira/releases/download/v3.2/GestaoFinanceira_v3.2.exe) | 🪟 **Windows** 10 ou 11, 64 bits: instala ou atualiza o programa (versão **3.2**) |
 | [GestaoFinanceira_v3.0_Mac_ChipApple.pkg](https://github.com/Formatec-informatica/gestao-financeira/releases/download/v3.0/GestaoFinanceira_v3.0_Mac_ChipApple.pkg) | 🍎 **Mac com chip Apple** (M1, M2, M3, M4...), versão **3.0** |
 | [GestaoFinanceira_v3.0_Mac_Intel.pkg](https://github.com/Formatec-informatica/gestao-financeira/releases/download/v3.0/GestaoFinanceira_v3.0_Mac_Intel.pkg) | 🍎 **Mac com processador Intel**, versão **3.0** |
 
