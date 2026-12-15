@@ -1,9 +1,9 @@
 {
-  "versao": "3.2",
-  "data": "13/12/2026",
-  "notas": "Gestão Financeira 3.2\n- Importar clientes, fornecedores, produtos e serviços de uma planilha\n- Lê o Excel antigo .xls (e .xlsb) em todas as importações\n- Mensagens do WhatsApp editáveis (orçamento, OS, recibo, cobrança)\n- Despesas por categoria dentro de Contas a pagar e receber\n- Botões de Contas numa linha só",
+  "versao": "3.3",
+  "data": "14/12/2026",
+  "notas": "Gestão Financeira 3.3 para Windows\n\n- Importe entradas e saídas juntas ou separadas e confira os dados na prévia mais rápida.\n- Vincule pagamentos totais ou parciais às faturas pelo extrato bancário. Acompanhe o saldo e os gráficos mensais em Cartões.\n- Consulte o demonstrativo anual por categoria e por lançamento.\n- Converse com o GF Assistente local pelo robô no rodapé ou pelo atalho Ctrl+J.\n- Configure os lembretes de pendências e o bloqueio por inatividade em Ferramentas. A inicialização com o Windows fica ativada por padrão, respeitando a escolha de desativar.",
   "instalador": {
-    "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v3.2/GestaoFinanceira_v3.2.exe",
-    "sha256": "3f7bb2e356692b07980b172c1945dc19adaa42e7d36c032c57da40c6a3a3a1c8"
+    "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v3.3/GestaoFinanceira_v3.3.exe",
+    "sha256": "194cb9dbda50e6cf374a597cbeb83db4eca67a9f696666ee7020dbde7cdc4fd9"
   }
 }
