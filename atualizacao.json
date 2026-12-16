@@ -1,19 +1,9 @@
 {
-  "versao": "3.4",
-  "data": "16/12/2026",
-  "notas": "Gestão Financeira 3.4 para Windows e Mac\n\n- Abra Empresa e Familiar em janelas separadas e vincule os dois modos no mesmo computador com autorização do responsável.\n- Confira as parcelas antes de salvar compras no cartão. Revise estornos e concilie o saldo inicial da fatura ao importar compras.\n- Consulte os lançamentos pelos subtotais do demonstrativo anual e acompanhe vencimentos e previsões de saldo por conta.\n- Encontre ferramentas pela pesquisa, salve favoritos e consulte o GF Assistente na tela aberta.\n- No Windows, acompanhe o progresso da atualização e conheça as telas do programa durante a instalação.\n\nNo Mac, escolha o pacote ChipApple para Apple Silicon ou Intel para processadores Intel.",
+  "versao": "3.5",
   "instalador": {
-    "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v3.4/GestaoFinanceira_v3.4.exe",
-    "sha256": "0f34667399cbd2c38881b5e20abad06a8247266460527a3997029d51a73d4f3c"
+    "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v3.5/GestaoFinanceira_v3.5.exe",
+    "sha256": "b9367e416e816093e09217b4c793e1a45c7cdc1d6b4e6b215262f82297e95ac0"
   },
-  "mac": {
-    "arm64": {
-      "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v3.4/GestaoFinanceira_v3.4_Mac_ChipApple.pkg",
-      "sha256": "d901915ee5ec8716064802e8274e51bd6ca5f9b9ba42824a7b23e210b4b55d42"
-    },
-    "x86_64": {
-      "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v3.4/GestaoFinanceira_v3.4_Mac_Intel.pkg",
-      "sha256": "d57edceaab9d688efa145dff5e58480494f28485e70aa179366eee1cc62ef1b3"
-    }
-  }
+  "data": "16/12/2026",
+  "notas": "Gestão Financeira 3.5 para Windows\n\n- Envie despesas em lote entre Empresa e Familiar. O destinatário confere antes de aceitar. Para usar o envio nos dois sentidos pela rede, atualize os dois computadores.\n- Confira as contas sugeridas na importação do extrato e pule ocorrências na agenda.\n- Consulte os itens e descontos nos recibos e nos pedidos agrupados da lixeira.\n- Configure os lembretes e o bloqueio por inatividade em Ferramentas."
 }
