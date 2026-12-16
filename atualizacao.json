@@ -4,7 +4,7 @@
   "notas": "Gestão Financeira 3.4 para Windows e Mac\n\n- Abra Empresa e Familiar em janelas separadas e vincule os dois modos no mesmo computador com autorização do responsável.\n- Confira as parcelas antes de salvar compras no cartão. Revise estornos e concilie o saldo inicial da fatura ao importar compras.\n- Consulte os lançamentos pelos subtotais do demonstrativo anual e acompanhe vencimentos e previsões de saldo por conta.\n- Encontre ferramentas pela pesquisa, salve favoritos e consulte o GF Assistente na tela aberta.\n- No Windows, acompanhe o progresso da atualização e conheça as telas do programa durante a instalação.\n\nNo Mac, escolha o pacote ChipApple para Apple Silicon ou Intel para processadores Intel.",
   "instalador": {
     "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v3.4/GestaoFinanceira_v3.4.exe",
-    "sha256": "0ac4b71aba1bb08d0965e4baf42b797aeb0d7dad1e93f05c3b974e4365572ac2"
+    "sha256": "0f34667399cbd2c38881b5e20abad06a8247266460527a3997029d51a73d4f3c"
   },
   "mac": {
     "arm64": {
