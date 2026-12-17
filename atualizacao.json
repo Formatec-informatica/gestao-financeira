@@ -1,9 +1,9 @@
 {
-  "versao": "3.6",
+  "versao": "3.7",
   "instalador": {
-    "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v3.6/GestaoFinanceira_v3.6.exe",
-    "sha256": "f84e9a2641a359402ae3862cd0581cf0c488855cc672ea45525814368b93f374"
+    "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v3.7/GestaoFinanceira_v3.7.exe",
+    "sha256": "bc323a3bcbe74642d4dd8db18996ad240a2431c7695423de372a06d33bdaf8d7"
   },
   "data": "16/12/2026",
-  "notas": "Gestão Financeira 3.6 para Windows\n\n- Extrato: transferências entre as suas contas são pareadas (sem virar receita e despesa), a 2ª importação do mesmo período não duplica e a conciliação pode ser desfeita mantendo o lançamento.\n- Extrato: prévia das colunas do CSV/Excel com modelos por banco (prontos e salvos).\n- Planejamento: saldo dia a dia por conta, aviso de saldo negativo e comparação com o mês anterior e os últimos 7 dias.\n- Lançamentos e cartão: opções avançadas (subcategoria, etiquetas, centro de custo, encargos, desconto, divisão em categorias, comprovante, repetição mensal e Salvar e continuar).\n- Histórico de notificações, GF Assistente com reservas, faturas e saldo projetado, Relatórios avançados, DRE gerencial, Exclusões de categorias e Simuladores do Familiar."
+  "notas": "Gestão Financeira 3.7 para Windows\n\n- Pesquise clientes nos dois campos e encontre produtos por nome ou ID.\n- Confirme cadastros com contatos compartilhados e escolha entre itens de mesmo nome.\n- Anexe arquivos de até 100 MB sem conversão e comprovantes de até 20 MB. O novo clipe azul acompanha o tema.\n- Os backups do programa incluem os anexos. Para transferir dados, use o backup completo.\n- Consulte as novidades e escolha entre atualizar agora ou receber outro lembrete em uma hora.\n\nEm rede, atualize o computador principal e os terminais.\r\n"
 }
