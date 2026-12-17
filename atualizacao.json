@@ -1,9 +1,9 @@
 {
-  "versao": "3.5",
+  "versao": "3.6",
   "instalador": {
-    "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v3.5/GestaoFinanceira_v3.5.exe",
-    "sha256": "b9367e416e816093e09217b4c793e1a45c7cdc1d6b4e6b215262f82297e95ac0"
+    "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v3.6/GestaoFinanceira_v3.6.exe",
+    "sha256": "f84e9a2641a359402ae3862cd0581cf0c488855cc672ea45525814368b93f374"
   },
   "data": "16/12/2026",
-  "notas": "Gestão Financeira 3.5 para Windows\n\n- Envie despesas em lote entre Empresa e Familiar. O destinatário confere antes de aceitar. Para usar o envio nos dois sentidos pela rede, atualize os dois computadores.\n- Confira as contas sugeridas na importação do extrato e pule ocorrências na agenda.\n- Consulte os itens e descontos nos recibos e nos pedidos agrupados da lixeira.\n- Configure os lembretes e o bloqueio por inatividade em Ferramentas."
+  "notas": "Gestão Financeira 3.6 para Windows\n\n- Extrato: transferências entre as suas contas são pareadas (sem virar receita e despesa), a 2ª importação do mesmo período não duplica e a conciliação pode ser desfeita mantendo o lançamento.\n- Extrato: prévia das colunas do CSV/Excel com modelos por banco (prontos e salvos).\n- Planejamento: saldo dia a dia por conta, aviso de saldo negativo e comparação com o mês anterior e os últimos 7 dias.\n- Lançamentos e cartão: opções avançadas (subcategoria, etiquetas, centro de custo, encargos, desconto, divisão em categorias, comprovante, repetição mensal e Salvar e continuar).\n- Histórico de notificações, GF Assistente com reservas, faturas e saldo projetado, Relatórios avançados, DRE gerencial, Exclusões de categorias e Simuladores do Familiar."
 }
