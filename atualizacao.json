@@ -1,9 +1,9 @@
 {
-  "versao": "3.9",
+  "versao": "4.0",
   "instalador": {
-    "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v3.9/GestaoFinanceira_v3.9.exe",
-    "sha256": "8338fedd9b8a34e83d51d561ebb2f8fa066c8e1aae9305d601ee7824b09c89e6"
+    "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v4.0/GestaoFinanceira_v4.0.exe",
+    "sha256": "f10ddb62b221097ec782d1d95f36637439a8561f03383fe4f1b6205f12116e82"
   },
   "data": "17/12/2026",
-  "notas": "Gestão Financeira 3.9 para Windows\n\n- Pesquise clientes e fornecedores vendo só o que combina com o texto digitado. A lista completa fica em Ver todos.\n- Fechar as sugestões pelo X não tira mais clientes e fornecedores das pesquisas.\n- Sugestões ao digitar iguais em todo o programa, nos modos Empresa e Familiar: produtos, estoque, categorias, cartões e os demais campos.\n- Cabeçalho do instalador e da atualização alinhado ao centro do ícone.\n\nEm rede, atualize o computador principal e os terminais.\n"
+  "notas": "Gestão Financeira 4.0 para Windows\n\n- Importar extrato: a Categoria das entradas mostra todas as categorias cadastradas.\n- Corrigido o erro ao abrir a aba 🏪 Estabelecimento do Cadastro com o GF Assistente ligado.\n\nEm rede, atualize o computador principal e os terminais.\n"
 }
