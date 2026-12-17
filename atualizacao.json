@@ -1,9 +1,9 @@
 {
-  "versao": "3.7",
+  "versao": "3.8",
   "instalador": {
-    "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v3.7/GestaoFinanceira_v3.7.exe",
-    "sha256": "bc323a3bcbe74642d4dd8db18996ad240a2431c7695423de372a06d33bdaf8d7"
+    "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v3.8/GestaoFinanceira_v3.8.exe",
+    "sha256": "3e88f271ea9673589bfe60333de7bbc60fa8a03f4ac0f9d82e0b94f21764d79b"
   },
-  "data": "16/12/2026",
-  "notas": "Gestão Financeira 3.7 para Windows\n\n- Pesquise clientes nos dois campos e encontre produtos por nome ou ID.\n- Confirme cadastros com contatos compartilhados e escolha entre itens de mesmo nome.\n- Anexe arquivos de até 100 MB sem conversão e comprovantes de até 20 MB. O novo clipe azul acompanha o tema.\n- Os backups do programa incluem os anexos. Para transferir dados, use o backup completo.\n- Consulte as novidades e escolha entre atualizar agora ou receber outro lembrete em uma hora.\n\nEm rede, atualize o computador principal e os terminais.\r\n"
+  "data": "17/12/2026",
+  "notas": "Gestão Financeira 3.8 para Windows\n\n- Edite parcelas e recorrências com seleção individual, prévia de totais e opção de desfazer.\n- Programe despesas anuais e confira as datas antes de salvar.\n- Dê baixa com cartão sem duplicar a despesa.\n- Consulte a tela inicial adaptada para notebooks.\n\nEm rede, atualize o computador principal e os terminais.\n"
 }
