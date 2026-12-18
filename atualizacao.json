@@ -1,9 +1,9 @@
 {
-  "versao": "4.2",
+  "versao": "4.3",
   "instalador": {
-    "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v4.2/GestaoFinanceira_v4.2.exe",
-    "sha256": "09466804cc2720415392187e0c7c964dad99b96bb45a473f40bf42f97bb43907"
+    "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v4.3/GestaoFinanceira_v4.3.exe",
+    "sha256": "a82dc6db33c30b346382b3be3c8bf1b48614f49a97d3d7d1392ce6bab9d1265f"
   },
   "data": "18/12/2026",
-  "notas": "Gestão Financeira 4.2 para Windows\n\n- 🪟 Instalação em Arquivos de Programas, para todos os usuários, e no Painel de Controle como um programa normal. A atualização pede a permissão de administrador do Windows. Os dados não mudam de lugar.\n- 🤑 Coluna Desconto nas Entradas e Saídas: ao abrir um pedido, cada item mostra o desconto dele. O desconto total pode ser digitado quando os itens não têm desconto.\n- 🔎 Produto ou serviço pesquisa como clientes e fornecedores: sugestões só ao digitar, ✖ para limpar e ✕ para tirar um nome da lista.\n- ↔️ Nomes alinhados nas tabelas de Entradas e Saídas, com ou sem a seta dos pedidos.\n- ⚡ Programa mais rápido ao recarregar as tabelas, abrir o Resultado mensal e gravar a planilha do mês.\n\nEm rede, atualize o computador principal e os terminais.\n"
+  "notas": "Gestão Financeira 4.3 para Windows\n\n- 💳 Forma de pagamento em cada item do pedido: os itens a mais começam com a forma do item 1 e podem ser trocados um a um. Com Cartão misturado a outra forma, parcelas e taxa valem só sobre os itens no Cartão.\n- ✏️ Troque o valor unitário e a forma de pagamento de um item direto na tabela de Entradas e Saídas, com dois cliques, sem abrir o pedido.\n- 🏠 Vários itens por lançamento também no modo Familiar, com forma de pagamento em cada item, inclusive na despesa.\n- 🪟 Janelas sempre dentro do programa, normal ou maximizado, com a barra de rolagem acompanhando o campo.\n- 🧾 Importar nota de compra nas Saídas (Empresa) e Despesas (Familiar): XML da nota, QR Code em foto ou PDF e recibo comum. A Nova saída abre preenchida, e no Empresa os itens podem entrar no Estoque.\n\nEm rede, atualize o computador principal e os terminais.\n"
 }
