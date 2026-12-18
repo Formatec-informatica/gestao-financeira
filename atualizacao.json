@@ -1,9 +1,9 @@
 {
-  "versao": "4.1",
+  "versao": "4.2",
   "instalador": {
-    "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v4.1/GestaoFinanceira_v4.1.exe",
-    "sha256": "9e75bc387822077072bb5cb4217fd6c892e3dd0a6ad1027aa688fc818adebbf7"
+    "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v4.2/GestaoFinanceira_v4.2.exe",
+    "sha256": "09466804cc2720415392187e0c7c964dad99b96bb45a473f40bf42f97bb43907"
   },
-  "data": "17/12/2026",
-  "notas": "Gestão Financeira 4.1 para Windows\n\n- 📆 Demonstrativo anual: mostra também as receitas e despesas previstas (contas em aberto, faturas dos cartões e repetições), com ◀ ▶ para trocar o ano.\n- 🏷️ Uma lista só de categorias em todo o programa, com \"➕ Adicionar categoria...\" no fim de cada lista.\n- 📅 Edição de vencimentos nas compras, cartões, contas, recorrências e financiamentos.\n- 🔁 Repetir fica em Opções avançadas da Nova saída (a Nova entrada não tem mais a opção).\n- 🏦 Modelos de CSV da importação com a logo do banco.\n- Campos de pesquisa sem a seta ▾ (as sugestões aparecem ao digitar).\n- 📊 Gráficos: legenda de cinco ou seis linhas, conforme a altura da tela.\n- Instalador: textos do cabeçalho alinhados com o nome Gestão Financeira.\n\nEm rede, atualize o computador principal e os terminais.\n"
+  "data": "18/12/2026",
+  "notas": "Gestão Financeira 4.2 para Windows\n\n- 🪟 Instalação em Arquivos de Programas, para todos os usuários, e no Painel de Controle como um programa normal. A atualização pede a permissão de administrador do Windows. Os dados não mudam de lugar.\n- 🤑 Coluna Desconto nas Entradas e Saídas: ao abrir um pedido, cada item mostra o desconto dele. O desconto total pode ser digitado quando os itens não têm desconto.\n- 🔎 Produto ou serviço pesquisa como clientes e fornecedores: sugestões só ao digitar, ✖ para limpar e ✕ para tirar um nome da lista.\n- ↔️ Nomes alinhados nas tabelas de Entradas e Saídas, com ou sem a seta dos pedidos.\n- ⚡ Programa mais rápido ao recarregar as tabelas, abrir o Resultado mensal e gravar a planilha do mês.\n\nEm rede, atualize o computador principal e os terminais.\n"
 }
