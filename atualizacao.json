@@ -2,7 +2,7 @@
   "versao": "4.5",
   "instalador": {
     "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v4.5/GestaoFinanceira_v4.5.exe",
-    "sha256": "3e23b21919496f622897a35adac02c942de069300f35e59551e9a3504301ea95"
+    "sha256": "d59e6a5b0af9cb229cc82c253f66428a71d398fc1574f0528ee32bbf46eaade4"
   },
   "data": "19/12/2026",
   "notas": "Gestão Financeira 4.5 para Windows\n\n- 🔍 Consultar backup anterior (Ferramentas → Backup e restauração): abra um backup só para consulta, compare com os dados atuais e recupere só o item escolhido, sem duplicar e sem mexer nos lançamentos atuais.\n- 🗑️ Excluídos em Cartões, Metas de economia, Dívidas, Pedidos em aberto, Estabelecimentos e Categorias, com restauração completa e 🔍 Localizar no backup em todas as abas Excluídos.\n- 💳 Cartões com simulação de fechamento, seleção da fatura por vencimento, estornos e conciliação de créditos. Demonstrativo por compra, vencimento ou pagamento.\n- Conferência de possíveis pagamentos na importação e conversão de compras indevidas em baixas de fatura.\n- Ctrl+Z e Ctrl+Y atualizam as faturas dos cartões na hora.\n\nTambém entram as novidades da 4.4: catálogo offline com 3.944 emojis (nomes em português, pesquisa, favoritos e recentes) e ícones de categoria em compras, parcelas, demonstrativo anual e exclusões de categorias.\n\nEm rede, atualize o computador principal e os terminais.\n"
