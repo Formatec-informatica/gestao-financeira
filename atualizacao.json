@@ -1,6 +1,9 @@
 {
-  "versao": "0.0",
-  "data": "23/12/2026",
-  "notas": "Atualizações automáticas temporariamente pausadas.",
-  "pausado": true
+  "versao": "5.3",
+  "data": "24/12/2026",
+  "notas": "Gestão Financeira 5.3 para Windows\n\n- Cartões com busca de possíveis duplicidades e comparação de saldo e limite. Clique no resultado para localizar a fatura ou o agendamento.\n- Revisão de recorrências antigas com prévia de encerramento e proteção de pagamentos.\n- Correções na conciliação do extrato, no desfazer e na categoria de reembolso.\n- Barra de Contas em uma linha no modo Familiar e ajustes no Guia.\n- Importar nota voltou ao menu nos dois modos. Ajustes nos avisos e nas respostas do GF Assistente sobre cartões.\n- Mensagem de Natal nos dias 24 e 25 de dezembro.\n\nEm rede, atualize o computador principal e os terminais.",
+  "instalador": {
+    "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v5.3/GestaoFinanceira_v5.3.exe",
+    "sha256": "a604b3fcfed54de17abdfdd94716bddb6f778e99e33a36329b9f5818961df02b"
+  }
 }

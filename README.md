@@ -6,7 +6,7 @@ Aplicativo para **Windows** e **Mac** que controla as **entradas** (vendas) e as
 busca, recibos, relatórios em PDF e planilhas do Excel geradas automaticamente. Tem dois modos, com dados
 separados: **🏢 Empresa** e **🏠 Familiar** (as finanças da casa).
 
-**Windows 5.3 e Mac 3.4** (23/12/2026). No Windows, confira divergências de cartões, localize lançamentos e revise recorrências.
+**Windows 5.3 e Mac 3.4** (24/12/2026). No Windows, confira divergências de cartões, localize lançamentos e revise recorrências.
 
 ## Download
 
