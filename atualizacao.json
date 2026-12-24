@@ -1,9 +1,6 @@
 {
-  "versao": "5.3",
-  "instalador": {
-    "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v5.3/GestaoFinanceira_v5.3.exe",
-    "sha256": "776c6114f61336a58b518adfd109f8000c74ad61f1c4258bd64457e36838c259"
-  },
+  "versao": "0.0",
   "data": "23/12/2026",
-  "notas": "Gestão Financeira 5.3 para Windows\n\n- Cartões com busca de possíveis duplicidades e comparação de saldo e limite. Clique no resultado para localizar a fatura ou o agendamento.\n- Revisão de recorrências antigas com prévia de encerramento e proteção de pagamentos.\n- Correções na conciliação do extrato, no desfazer e na categoria de reembolso.\n- Barra de Contas em uma linha no modo Familiar e ajustes no Guia.\n\nEm rede, atualize o computador principal e os terminais."
+  "notas": "Atualizações automáticas temporariamente pausadas.",
+  "pausado": true
 }
