@@ -1,9 +1,9 @@
 {
-  "versao": "5.2",
+  "versao": "5.3",
   "instalador": {
-    "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v5.2/GestaoFinanceira_v5.2.exe",
-    "sha256": "69dc3420d933c14aa275e3283c87aa5ca192cee204fe6b3e9eda563f4ccaf97c"
+    "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v5.3/GestaoFinanceira_v5.3.exe",
+    "sha256": "776c6114f61336a58b518adfd109f8000c74ad61f1c4258bd64457e36838c259"
   },
   "data": "23/12/2026",
-  "notas": "Gestão Financeira 5.2 para Windows\n\n- Cartões: agendamentos recorrentes, conferência do limite e exclusão de várias compras. As mensalidades futuras passam a consumir limite na data da cobrança.\n- Guia de uso com 27 vídeos tutoriais e novos assuntos. GF Assistente atualizado.\n\nEm rede, atualize o computador principal e os terminais."
+  "notas": "Gestão Financeira 5.3 para Windows\n\n- Cartões com busca de possíveis duplicidades e comparação de saldo e limite. Clique no resultado para localizar a fatura ou o agendamento.\n- Revisão de recorrências antigas com prévia de encerramento e proteção de pagamentos.\n- Correções na conciliação do extrato, no desfazer e na categoria de reembolso.\n- Barra de Contas em uma linha no modo Familiar e ajustes no Guia.\n\nEm rede, atualize o computador principal e os terminais."
 }
