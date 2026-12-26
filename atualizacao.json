@@ -1,9 +1,9 @@
 {
-  "versao": "5.3",
-  "data": "24/12/2026",
-  "notas": "Gestão Financeira 5.3 para Windows\n\n- Cartões com busca de possíveis duplicidades e comparação de saldo e limite. Clique no resultado para localizar a fatura ou o agendamento.\n- Revisão de recorrências antigas com prévia de encerramento e proteção de pagamentos.\n- Correções na conciliação do extrato, no desfazer e na categoria de reembolso.\n- Barra de Contas em uma linha no modo Familiar e ajustes no Guia.\n- Importar nota voltou ao menu nos dois modos. Ajustes nos avisos e nas respostas do GF Assistente sobre cartões.\n- Mensagem de Natal nos dias 24 e 25 de dezembro.\n\nEm rede, atualize o computador principal e os terminais.",
+  "versao": "5.4",
+  "data": "26/12/2026",
+  "notas": "Gestão Financeira 5.4 para Windows\n\n- Confira as datas de compra e vencimento de cada parcela. As vencidas aparecem em vermelho. Edite a categoria de todas as parcelas com dois cliques.\n- Veja as pendências no próprio lembrete e ajuste horários e repetições no menu ao lado do relógio. A prévia sem login depende de autorização do administrador.\n- Encontre pesquisa, favoritos e filtros juntos na tela de Contas. As barras se ajustam à largura da janela.\n- Consulte compras e relatórios pelo GF Assistente offline e continue a conversa com perguntas sobre o mesmo lançamento.\n- O Guia de Uso explica o menu perto do relógio, a privacidade dos lembretes e a leitura em voz alta.",
   "instalador": {
-    "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v5.3/GestaoFinanceira_v5.3.exe",
-    "sha256": "a604b3fcfed54de17abdfdd94716bddb6f778e99e33a36329b9f5818961df02b"
+    "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v5.4/GestaoFinanceira_v5.4.exe",
+    "sha256": "33a97cabc409d0f9b750b11d38ac50258f75b98d69a6d32503988bab386fa769"
   }
 }

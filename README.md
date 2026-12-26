@@ -6,7 +6,7 @@ Aplicativo para **Windows** e **Mac** que controla as **entradas** (vendas) e as
 busca, recibos, relatórios em PDF e planilhas do Excel geradas automaticamente. Tem dois modos, com dados
 separados: **🏢 Empresa** e **🏠 Familiar** (as finanças da casa).
 
-**Windows 5.3 e Mac 3.4** (24/12/2026). No Windows, confira divergências de cartões, localize lançamentos e revise recorrências.
+**Windows 5.4 e Mac 3.4** (26/12/2026). No Windows, consulte parcelas, expanda os lembretes e acesse relatórios pelo GF Assistente offline.
 
 ## Download
 
@@ -14,7 +14,7 @@ separados: **🏢 Empresa** e **🏠 Familiar** (as finanças da casa).
 
 | Arquivo | Sistema |
 |---|---|
-| [GestaoFinanceira_v5.3.exe](https://github.com/Formatec-informatica/gestao-financeira/releases/download/v5.3/GestaoFinanceira_v5.3.exe) | 🪟 **Windows** 10 ou 11, 64 bits: instala ou atualiza o programa (versão **5.3**) |
+| [GestaoFinanceira_v5.4.exe](https://github.com/Formatec-informatica/gestao-financeira/releases/download/v5.4/GestaoFinanceira_v5.4.exe) | 🪟 **Windows** 10 ou 11, 64 bits: instala ou atualiza o programa (versão **5.4**) |
 | [GestaoFinanceira_v3.4_Mac_ChipApple.pkg](https://github.com/Formatec-informatica/gestao-financeira/releases/download/v3.4/GestaoFinanceira_v3.4_Mac_ChipApple.pkg) | 🍎 **Mac com chip Apple** (M1, M2, M3, M4...), versão **3.4** |
 | [GestaoFinanceira_v3.4_Mac_Intel.pkg](https://github.com/Formatec-informatica/gestao-financeira/releases/download/v3.4/GestaoFinanceira_v3.4_Mac_Intel.pkg) | 🍎 **Mac com processador Intel**, versão **3.4** |
 
