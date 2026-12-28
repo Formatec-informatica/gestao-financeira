@@ -6,7 +6,7 @@ Aplicativo para **Windows** e **Mac** que controla as **entradas** (vendas) e as
 busca, recibos, relatórios em PDF e planilhas do Excel geradas automaticamente. Tem dois modos, com dados
 separados: **🏢 Empresa** e **🏠 Familiar** (as finanças da casa).
 
-**Windows 5.4 e Mac 3.4** (26/12/2026). No Windows, consulte parcelas, expanda os lembretes e acesse relatórios pelo GF Assistente offline.
+**Windows 5.5 e Mac 3.4** (27/12/2026). No Windows, o backup pode ir sozinho para o seu Google Drive, a ativação é feita pelo e-mail da licença e as abas mudam de lugar.
 
 ## Download
 
@@ -14,7 +14,7 @@ separados: **🏢 Empresa** e **🏠 Familiar** (as finanças da casa).
 
 | Arquivo | Sistema |
 |---|---|
-| [GestaoFinanceira_v5.4.exe](https://github.com/Formatec-informatica/gestao-financeira/releases/download/v5.4/GestaoFinanceira_v5.4.exe) | 🪟 **Windows** 10 ou 11, 64 bits: instala ou atualiza o programa (versão **5.4**) |
+| [GestaoFinanceira_v5.5.exe](https://github.com/Formatec-informatica/gestao-financeira/releases/download/v5.5/GestaoFinanceira_v5.5.exe) | 🪟 **Windows** 10 ou 11, 64 bits: instala ou atualiza o programa (versão **5.5**) |
 | [GestaoFinanceira_v3.4_Mac_ChipApple.pkg](https://github.com/Formatec-informatica/gestao-financeira/releases/download/v3.4/GestaoFinanceira_v3.4_Mac_ChipApple.pkg) | 🍎 **Mac com chip Apple** (M1, M2, M3, M4...), versão **3.4** |
 | [GestaoFinanceira_v3.4_Mac_Intel.pkg](https://github.com/Formatec-informatica/gestao-financeira/releases/download/v3.4/GestaoFinanceira_v3.4_Mac_Intel.pkg) | 🍎 **Mac com processador Intel**, versão **3.4** |
 
@@ -59,12 +59,13 @@ O SHA-256 de cada arquivo está em [`versao/SHA256SUMS.txt`](versao/SHA256SUMS.t
 ## Segurança dos dados
 
 - **Backup automático** do banco ao abrir, a cada 2 minutos (se algo mudou) e ao fechar, guardando os últimos 14 dias.
+- ☁️ **Backup na nuvem** (Windows, opcional): o backup criptografado vai para o seu Google Drive a cada 1 hora e ao fechar o programa.
 - Backup e restauração manuais, para levar os dados a outro computador.
 - **Desfazer e refazer** (Ctrl+Z / Ctrl+Y), **Histórico de alterações** e aba **Excluídos** para restaurar o que foi apagado.
 - Ao atualizar ou desinstalar, os dados **não são apagados**.
 - 🔐 **Dados e backups criptografados** (desde a 2.9): para abrir um backup em outro computador, o programa pede a **chave dos dados**, que o administrador vê em ⚙️ Ferramentas › 🔑 Chave dos dados. Guarde-a fora do computador.
 - 🔑 **Senha forte** e bloqueio depois de 5 senhas erradas; na rede, a conexão é criptografada e o login é conferido pelo computador principal.
-- 🛡️ Nada é enviado para a Formatec: os dados ficam só no seu computador (veja ⚙️ Ferramentas › 🛡️ Privacidade e LGPD).
+- 🛡️ Os seus lançamentos e cadastros não são enviados para a Formatec. Para a ativação pelo e-mail, vão só o e-mail da licença, o código e o nome do computador. Veja ⚙️ Ferramentas › 🛡️ Privacidade e LGPD e a [política de privacidade](https://headless-kjmuugifkwg-formatecinformatica-1413.wix-site-host.com/privacidade.html).
 
 ## Idiomas e tema
 
