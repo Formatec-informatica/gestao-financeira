@@ -3,7 +3,7 @@
   "data": "29/12/2026",
   "notas": "Gestão Financeira 5.6 para Windows\n\n- Cartões. Corrija uma parcela, as seguintes ou todas as parcelas da compra. O sistema preserva os pagamentos e mostra diferenças e créditos antes de salvar. Alterar valores pagos ou conciliados exige a senha do administrador.\n- No Familiar, edite quem gastou mesmo após a baixa.\n- Escolha os melhores dias de compra de cada cartão ou deixe o cálculo automático.\n- Confira o orçamento por categoria, quanto ainda pode gastar por dia e a variação em relação ao mês anterior.\n- No extrato, consulte lançamentos anteriores ao saldo inicial sem duplicar os totais. Use os filtros Histórico e Sem conta.\n- O GF Assistente responde a perguntas com filtros e períodos e permite ensinar novas perguntas.\n- A janela de backup na nuvem se adapta melhor a notebooks.\n\nEm rede, atualize primeiro o computador principal e depois os terminais.",
   "instalador": {
-    "url": "https://github.com//releases/download/v5.6/GestaoFinanceira_v5.6.exe",
+    "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v5.6/GestaoFinanceira_v5.6.exe",
     "sha256": "3e4a3cc51d642e94802f20bf739ad3d07d48b44f43af0f8e91da700eff3dfda7"
   }
 }
