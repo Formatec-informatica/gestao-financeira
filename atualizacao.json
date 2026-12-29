@@ -1,9 +1,9 @@
 {
-  "versao": "5.5",
-  "data": "27/12/2026",
-  "notas": "Gestão Financeira 5.5 para Windows\n\n- Backup na nuvem: entre com a sua conta do Google e o backup criptografado vai sozinho para o seu Google Drive.\n- Ativação pelo e-mail da licença. Para trocar de computador, é só transferir a licença.\n- Na Visão geral da Empresa, veja o saldo das contas, o que falta pagar em cada cartão até o fim do mês e quanto sobra depois. No Familiar, a linha dos cartões aparece no Início.\n- O administrador escolhe se o programa pede usuário e senha ao abrir.\n- Mude as abas de lugar arrastando com o mouse ou com o botão direito.\n- Licença de uso e licenças de terceiros em Ferramentas, e mais detalhes em Privacidade e LGPD. Na primeira abertura, o administrador vê a licença de uso.",
+  "versao": "5.6",
+  "data": "29/12/2026",
+  "notas": "Gestão Financeira 5.6 para Windows\n\n- Cartões. Corrija uma parcela, as seguintes ou todas as parcelas da compra. O sistema preserva os pagamentos e mostra diferenças e créditos antes de salvar. Alterar valores pagos ou conciliados exige a senha do administrador.\n- No Familiar, edite quem gastou mesmo após a baixa.\n- Escolha os melhores dias de compra de cada cartão ou deixe o cálculo automático.\n- Confira o orçamento por categoria, quanto ainda pode gastar por dia e a variação em relação ao mês anterior.\n- No extrato, consulte lançamentos anteriores ao saldo inicial sem duplicar os totais. Use os filtros Histórico e Sem conta.\n- O GF Assistente responde a perguntas com filtros e períodos e permite ensinar novas perguntas.\n- A janela de backup na nuvem se adapta melhor a notebooks.\n\nEm rede, atualize primeiro o computador principal e depois os terminais.",
   "instalador": {
-    "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v5.5/GestaoFinanceira_v5.5.exe",
-    "sha256": "3e1dcfb4de01eae737e5df6ca29d350a2d0d1bec0f62037d2ff58780322494f7"
+    "url": "https://github.com//releases/download/v5.6/GestaoFinanceira_v5.6.exe",
+    "sha256": "3e4a3cc51d642e94802f20bf739ad3d07d48b44f43af0f8e91da700eff3dfda7"
   }
 }
