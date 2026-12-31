@@ -1,9 +1,9 @@
 {
-  "versao": "5.7",
+  "versao": "5.8",
   "data": "31/12/2026",
-  "notas": "Gestão Financeira 5.7 para Windows\n\n- Lembretes com abas Agendamentos e Pendências nos modos Empresa e Familiar.\n- Importação bancária simples ou avançada, com resumo e revisão de possíveis duplicidades e estornos.\n- Conciliação com pagamentos em datas próximas e criação de regras pelo extrato mesmo após a baixa.\n- Correção da conta bancária de pagamentos e melhorias na conferência de saldos e despesas compartilhadas.\n\nEm rede, atualize primeiro o computador principal e depois os terminais.",
+  "notas": "Gestão Financeira 5.8 para Windows\n\n- Fatura de cartão paga no programa e debitada pelo banco em outro dia: aparece em Duplicidades, e a importação do extrato pergunta antes de lançar de novo.\n- Pedágio cobrado, estornado e cobrado de novo com desconto: uma só confirmação na importação do extrato, e fica apenas o valor final.\n- Lembretes: clique em Vencidas, Vencem hoje, Vencem amanhã ou Próximos 7 dias para ver as contas em uma nova aba.\n- Abertura mais rápida: a tela principal é montada em menos tempo e só aparece depois de pronta.\n\nEm rede, atualize primeiro o computador principal e depois os terminais.",
   "instalador": {
-    "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v5.7/GestaoFinanceira_v5.7.exe",
-    "sha256": "b586b5482a00431dbae89012e590c34450e72a644da927394d64bc9bb863a364"
+    "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v5.8/GestaoFinanceira_v5.8.exe",
+    "sha256": "cc53c624873fd7ad8cc9b017bff4e5fbbb7f4a2d5d6d1c0b6bc611abc491ff71"
   }
 }
