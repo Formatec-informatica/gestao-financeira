@@ -1,19 +1,9 @@
 {
-  "versao": "5.8",
-  "data": "31/12/2026",
-  "notas": "Gestão Financeira 5.8 para Windows\n\n- Fatura de cartão paga no programa e debitada pelo banco em outro dia: aparece em Duplicidades, e a importação do extrato pergunta antes de lançar de novo.\n- Pedágio cobrado, estornado e cobrado de novo com desconto: uma só confirmação na importação do extrato, e fica apenas o valor final.\n- Lembretes: clique em Vencidas, Vencem hoje, Vencem amanhã ou Próximos 7 dias para ver as contas em uma nova aba.\n- Abertura mais rápida: a tela principal é montada em menos tempo e só aparece depois de pronta.\n\nEm rede, atualize primeiro o computador principal e depois os terminais.",
+  "versao": "5.9",
+  "data": "01/01/2027",
+  "notas": "Gestão Financeira 5.9 para Windows\n\n- Lembretes: o aviso já abre no centro da lista, com as contas em uma tabela.\n- Estoque baixo: o aviso tem o mesmo visual dos Lembretes e abre logo abaixo dos botões do Estoque.\n- Programa aberto na virada do dia, do mês ou do ano: passa sozinho para o novo dia.\n- Guia de uso: tema novo Extrato do banco e explicações das novidades.\n- Vídeos tutoriais 28 a 49 no Guia de uso, no menu Vídeos tutoriais e no GF Assistente.\n- Sobre e atualizações: ícones coloridos e botões reorganizados.\n- Painel de Controle do Windows: o programa aparece com o ano no nome.\n\nEm rede, atualize primeiro o computador principal e depois os terminais.",
   "instalador": {
-    "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v5.8/GestaoFinanceira_v5.8.exe",
-    "sha256": "cc53c624873fd7ad8cc9b017bff4e5fbbb7f4a2d5d6d1c0b6bc611abc491ff71"
-  },
-  "mac": {
-    "arm64": {
-      "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v5.8/GestaoFinanceira_v5.8_Mac_ChipApple.pkg",
-      "sha256": "976df6e50ea97079d6ae475cab50eda9e70b158f2b6ebbe59fe2bd32eacc6c40"
-    },
-    "x86_64": {
-      "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v5.8/GestaoFinanceira_v5.8_Mac_Intel.pkg",
-      "sha256": "7bdaf74c0fb9a9759ee12b3ace798522d1bda8cec1aa5fd14765e05a2a48a896"
-    }
+    "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v5.9/GestaoFinanceira_v5.9.exe",
+    "sha256": "b7aa835a21630bff15426b3abdf26d201f25e7941a881a18ba5e666d247d185e"
   }
 }

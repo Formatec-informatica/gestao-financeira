@@ -6,7 +6,7 @@ Aplicativo para **Windows** e **Mac** que controla as **entradas** (vendas) e as
 busca, recibos, relatórios em PDF e planilhas do Excel geradas automaticamente. Tem dois modos, com dados
 separados: **🏢 Empresa** e **🏠 Familiar** (as finanças da casa).
 
-**Versão atual: 5.8, para Windows e Mac** (31/12/2026). A importação do extrato evita lançar de novo a fatura já paga, confirma os pedágios estornados de uma só vez, e os lembretes abrem as contas em uma nova aba.
+**Windows 5.9** (01/01/2027) **e Mac 5.8** (31/12/2026). No Windows, os lembretes abrem no centro da lista com as contas em uma tabela, o programa passa sozinho para o novo dia na virada, e o Guia de uso ganhou o tema Extrato do banco e novos vídeos.
 
 ## Download
 
@@ -14,7 +14,7 @@ separados: **🏢 Empresa** e **🏠 Familiar** (as finanças da casa).
 
 | Arquivo | Sistema |
 |---|---|
-| [GestaoFinanceira_v5.8.exe](https://github.com/Formatec-informatica/gestao-financeira/releases/download/v5.8/GestaoFinanceira_v5.8.exe) | 🪟 **Windows** 10 ou 11, 64 bits: instala ou atualiza o programa (versão **5.8**) |
+| [GestaoFinanceira_v5.9.exe](https://github.com/Formatec-informatica/gestao-financeira/releases/download/v5.9/GestaoFinanceira_v5.9.exe) | 🪟 **Windows** 10 ou 11, 64 bits: instala ou atualiza o programa (versão **5.9**) |
 | [GestaoFinanceira_v5.8_Mac_ChipApple.pkg](https://github.com/Formatec-informatica/gestao-financeira/releases/download/v5.8/GestaoFinanceira_v5.8_Mac_ChipApple.pkg) | 🍎 **Mac com chip Apple** (M1, M2, M3, M4...), versão **5.8** |
 | [GestaoFinanceira_v5.8_Mac_Intel.pkg](https://github.com/Formatec-informatica/gestao-financeira/releases/download/v5.8/GestaoFinanceira_v5.8_Mac_Intel.pkg) | 🍎 **Mac com processador Intel**, versão **5.8** |
 
