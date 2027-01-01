@@ -5,5 +5,15 @@
   "instalador": {
     "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v5.9/GestaoFinanceira_v5.9.exe",
     "sha256": "b7aa835a21630bff15426b3abdf26d201f25e7941a881a18ba5e666d247d185e"
+  },
+  "mac": {
+    "arm64": {
+      "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v6.0/GestaoFinanceira_v6.0_Mac_ChipApple.pkg",
+      "sha256": "ba91b2bafaec0641eace1f4d57e16b21062033666bb747e0d7d407f5514adf20"
+    },
+    "x86_64": {
+      "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v6.0/GestaoFinanceira_v6.0_Mac_Intel.pkg",
+      "sha256": "1df799ba4c15f4d50ad63a1afad31e4fb7be2f4572e6595db4b6cbd0c68adb1f"
+    }
   }
 }
