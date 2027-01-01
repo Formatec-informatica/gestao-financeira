@@ -6,7 +6,7 @@ Aplicativo para **Windows** e **Mac** que controla as **entradas** (vendas) e as
 busca, recibos, relatórios em PDF e planilhas do Excel geradas automaticamente. Tem dois modos, com dados
 separados: **🏢 Empresa** e **🏠 Familiar** (as finanças da casa).
 
-**Windows 5.8 e Mac 3.4** (31/12/2026). No Windows, a importação do extrato evita lançar de novo a fatura já paga, confirma os pedágios estornados de uma só vez, e os lembretes abrem as contas em uma nova aba.
+**Versão atual: 5.8, para Windows e Mac** (31/12/2026). A importação do extrato evita lançar de novo a fatura já paga, confirma os pedágios estornados de uma só vez, e os lembretes abrem as contas em uma nova aba.
 
 ## Download
 
@@ -15,8 +15,8 @@ separados: **🏢 Empresa** e **🏠 Familiar** (as finanças da casa).
 | Arquivo | Sistema |
 |---|---|
 | [GestaoFinanceira_v5.8.exe](https://github.com/Formatec-informatica/gestao-financeira/releases/download/v5.8/GestaoFinanceira_v5.8.exe) | 🪟 **Windows** 10 ou 11, 64 bits: instala ou atualiza o programa (versão **5.8**) |
-| [GestaoFinanceira_v3.4_Mac_ChipApple.pkg](https://github.com/Formatec-informatica/gestao-financeira/releases/download/v3.4/GestaoFinanceira_v3.4_Mac_ChipApple.pkg) | 🍎 **Mac com chip Apple** (M1, M2, M3, M4...), versão **3.4** |
-| [GestaoFinanceira_v3.4_Mac_Intel.pkg](https://github.com/Formatec-informatica/gestao-financeira/releases/download/v3.4/GestaoFinanceira_v3.4_Mac_Intel.pkg) | 🍎 **Mac com processador Intel**, versão **3.4** |
+| [GestaoFinanceira_v5.8_Mac_ChipApple.pkg](https://github.com/Formatec-informatica/gestao-financeira/releases/download/v5.8/GestaoFinanceira_v5.8_Mac_ChipApple.pkg) | 🍎 **Mac com chip Apple** (M1, M2, M3, M4...), versão **5.8** |
+| [GestaoFinanceira_v5.8_Mac_Intel.pkg](https://github.com/Formatec-informatica/gestao-financeira/releases/download/v5.8/GestaoFinanceira_v5.8_Mac_Intel.pkg) | 🍎 **Mac com processador Intel**, versão **5.8** |
 
 > 🍎 **Qual é o meu Mac?** Menu  › **Sobre este Mac**: aparece "Chip Apple M..." (baixe o `_Mac_ChipApple`) ou "Processador Intel" (baixe o `_Mac_Intel`).
 
