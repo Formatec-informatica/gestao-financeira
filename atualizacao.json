@@ -1,10 +1,10 @@
 {
-  "versao": "5.9",
-  "data": "01/01/2027",
-  "notas": "Gestão Financeira 5.9 para Windows\n\n- Lembretes: o aviso já abre no centro da lista, com as contas em uma tabela.\n- Estoque baixo: o aviso tem o mesmo visual dos Lembretes e abre logo abaixo dos botões do Estoque.\n- Programa aberto na virada do dia, do mês ou do ano: passa sozinho para o novo dia.\n- Guia de uso: tema novo Extrato do banco e explicações das novidades.\n- Vídeos tutoriais 28 a 49 no Guia de uso, no menu Vídeos tutoriais e no GF Assistente.\n- Sobre e atualizações: ícones coloridos e botões reorganizados.\n- Painel de Controle do Windows: o programa aparece com o ano no nome.\n\nEm rede, atualize primeiro o computador principal e depois os terminais.",
+  "versao": "6.0",
+  "data": "02/01/2027",
+  "notas": "Gestão Financeira 6.0 para Windows\n\n- Empresa ganhou cadastro de proprietário e sócios, participação nos lucros, aportes e gastos pessoais.\n- Busque o cliente pelo CNPJ em Vendas, Orçamentos e Ordens de Serviço. Atualize estabelecimentos pelo CNPJ.\n- Confira despesas do cartão por centro de custo na Empresa ou por pessoa no Familiar.\n- Consulte Privacidade e LGPD em Ferramentas e veja os novos tópicos no Guia de Uso.\n\nEm rede, atualize primeiro o computador principal.",
   "instalador": {
-    "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v5.9/GestaoFinanceira_v5.9.exe",
-    "sha256": "b7aa835a21630bff15426b3abdf26d201f25e7941a881a18ba5e666d247d185e"
+    "url": "https://github.com/Formatec-informatica/gestao-financeira/releases/download/v6.0/GestaoFinanceira_v6.0.exe",
+    "sha256": "828192e1cdec4a127f691fbe9f7bbebae1db68314c817b15d98e2009da7b79f7"
   },
   "mac": {
     "arm64": {
